@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T05:30:27.437705+00:00",
- "count": 138,
+ "updated": "2026-12-06T15:07:32.531423+00:00",
+ "count": 142,
  "items": [
   {
    "title": "Man dressed as clown spotted prowling near primary school prompting police response",
@@ -619,6 +619,20 @@
    "verdict": "mention"
   },
   {
+   "title": "Bizarre Clown Sightings Spread to Georgia",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UV2trbFdJaXVOQ2lCcFpRal9xbm1PWnNqWWhqX0E3MVFFRjk0am16eHJjREdiX3p0Xy10OWV4VHM5YXlRM1hMNjNUVlFVQTFRVUNhQ1ZrNG1RcE5JR194aWlGR0RyQ1d5UlZ0YmlURjNHWmk1d05RM0NSYw?oc=5",
+   "snippet": "Bizarre Clown Sightings Spread to Georgia \u00a0\u00a0 The Daily Beast",
+   "source": "The Daily Beast",
+   "date": "2017-10-04T09:05:36+00:00",
+   "origin": "googlenews",
+   "score": 6,
+   "place": "Georgia",
+   "lat": 32.96,
+   "lon": -83.44,
+   "precision": "state",
+   "verdict": "possible sighting"
+  },
+  {
    "title": "Ohio man faces charges after chasing daughter while wearing clown mask",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQUdFNUM3MWdKQ2NLNnhiMWZ6QlNHR1B4S0ppUmdYczhvaV9CTFRZbkh2R3lDVzdCeHJCd0o4NW9VY3RmU1hFWjlNR2lTZXZ0dm5iZ3I0TC1DX28tV0NjVTd5VjNNVFFUNXJtQVExMm9rZmZmd1dKMVBKWGExekZpVVdZQ01DR1k5aGt3Tmw2YjNnS1YyNjBOT3ROVU1RSXlMV1JiNDJtcHBzZWt0UjkzeS1iaTB1aW9lZ3Znd2VXVjZVUVZCZEx4LXd5VmZaOHhFRjJXaFlB?oc=5",
    "snippet": "Ohio man faces charges after chasing daughter while wearing clown mask \u00a0\u00a0 USA Today",
@@ -757,6 +771,20 @@
    "lon": -81.38,
    "precision": "city",
    "verdict": "mention"
+  },
+  {
+   "title": "'Killer clown' sighted in Thornbury as police issue warning",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcjJxd3laMlc4Q2R6YkxxSFZHM2lxWGpGdE5pTHJBeDlCOUl3WkppQ29iU003MEZkMG1NbHg0b2RfNGFURldsSDFhSmc3a1ZkX1VjbnBQYk0ydXhsVzNjSDBscmlFTjhCXzJCUUNhUzJqNGhzdWFCeVVuYWNTZU51V2FUNXdLaVJfazNTV2VibFdBdXhTY3VDZzZsa3E4QThpYlBRRGJZMA?oc=5",
+   "snippet": "'Killer clown' sighted in Thornbury as police issue warning \u00a0\u00a0 gazetteseries.co.uk",
+   "source": "gazetteseries.co.uk",
+   "date": "2016-10-11T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 7,
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "precision": null,
+   "verdict": "possible sighting"
   },
   {
    "title": "Arlington Heights police investigate 'creepy clown' sightings",
@@ -925,6 +953,20 @@
    "lon": -106.49,
    "precision": "city",
    "verdict": "likely sighting"
+  },
+  {
+   "title": "Creepy clown sightings reported in Northampton",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HUzFBc0lTUC02QVV6QTFMcHI3cEcwcUJWdl85RmJUSnp5MFcwd2pJa3FYbWh1UTF3QUdUUkZsbDRmUFF4XzVwb0hHZkxkLXo4UnNqeHRhZzlfNjZpMnBHYUdhQTdWV29EV3F1eDkzTVZLUjFDSjRCWFh5SVZzZ9IBgwFBVV95cUxQbmt0STh0aElGQkVINklWLUFIcWJKQnlYZm1VU3NvYXRuU1hBRDJSMEVmc0RuNmotVlVROHdtZk85QnlLVmR4TW5MeDBmS2ZNQ2tOcG4xM1pkMjFQbm56RG1fTVd6a01pMzFjTk5vbDFYbE5mdnl2M2xod0dDR1hJeUJLSQ?oc=5",
+   "snippet": "Creepy clown sightings reported in Northampton \u00a0\u00a0 WWLP",
+   "source": "WWLP",
+   "date": "2016-10-05T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 8,
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "precision": null,
+   "verdict": "possible sighting"
   },
   {
    "title": "What authorities say about the clown sightings in Washington",
@@ -1123,17 +1165,17 @@
    "verdict": "possible sighting"
   },
   {
-   "title": "Creepy clown sightings have made their way to Topeka",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVBxR3BvVU9IMTlhTHBkd2JDdEFzWHhDbjFTaEVwdWV3T3V3QjZOVzdxTDJ0UDEzdm4wNFdvSWRlTXN2S3c5Sy1Fd29LdXhkMXc0YXFUSm1YTFpGVkRCd2RUZmR4OXlFSi1iR3M1ZzhqZWdsNHc2WWRvaDNyZk84WjFPT3E0ZDRLOGxseDlnZlBtRUhDUDg4?oc=5",
-   "snippet": "Creepy clown sightings have made their way to Topeka \u00a0\u00a0 WIBW",
-   "source": "WIBW",
+   "title": "Juvenile Arrested For Posting About 'Creepy Clown' Sighting In Union County",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa3M0QV8zSFF4VUZGX1lyeF9kUFYtRHNSWklnTW5YQ3dobGdWQ1VLRFA4aWVBTWNTVEtGYXRkLUNVVFNSaV9haS1ZTVdGYktiZ3hob2JUMUtzUE4wSm9KdURoWkFqOFJCcW1xVFZtck9kWHZ6bWkzeEFkcEQ2eUVhd1lzc0JOZXphMGVoN1h1bTJfYl94Q05UUHdZek1qVGEt?oc=5",
+   "snippet": "Juvenile Arrested For Posting About 'Creepy Clown' Sighting In Union County \u00a0\u00a0 Patch",
+   "source": "Patch",
    "date": "2016-10-03T07:00:00+00:00",
    "origin": "googlenews",
-   "score": 6,
-   "place": "Topeka, KS",
-   "lat": 39.05,
-   "lon": -95.68,
-   "precision": "city",
+   "score": 7,
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "precision": null,
    "verdict": "possible sighting"
   },
   {
@@ -1175,6 +1217,20 @@
    "place": "Washington, DC",
    "lat": 38.91,
    "lon": -77.04,
+   "precision": "city",
+   "verdict": "possible sighting"
+  },
+  {
+   "title": "Creepy clown sightings have made their way to Topeka",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVBxR3BvVU9IMTlhTHBkd2JDdEFzWHhDbjFTaEVwdWV3T3V3QjZOVzdxTDJ0UDEzdm4wNFdvSWRlTXN2S3c5Sy1Fd29LdXhkMXc0YXFUSm1YTFpGVkRCd2RUZmR4OXlFSi1iR3M1ZzhqZWdsNHc2WWRvaDNyZk84WjFPT3E0ZDRLOGxseDlnZlBtRUhDUDg4?oc=5",
+   "snippet": "Creepy clown sightings have made their way to Topeka \u00a0\u00a0 WIBW",
+   "source": "WIBW",
+   "date": "2016-10-03T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 6,
+   "place": "Topeka, KS",
+   "lat": 39.05,
+   "lon": -95.68,
    "precision": "city",
    "verdict": "possible sighting"
   },
@@ -1333,20 +1389,6 @@
    "verdict": "possible sighting"
   },
   {
-   "title": "Police downplay reports of creepy clown sightings \u2013 The Mercury",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3lDR2F1VFRGZTVRTld3bkVld3JsbERQRmNOaDgwdXhRamtMSVR2VzdHOXFzbktUZzJaSnluODlvZmYyUF9ENUdFWmRWWlJySEI3dWJZOUI4Vi1oR1pLUEk0eEo4WkVjUEhjWWkwZnozRnZESHlSaFd1dUY4a0ZvWHZMS1NQTDBDSzRSZFpJWlI?oc=5",
-   "snippet": "Police downplay reports of creepy clown sightings \u2013 The Mercury \u00a0\u00a0 www.pottsmerc.com",
-   "source": "www.pottsmerc.com",
-   "date": "2016-09-29T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 10,
-   "place": null,
-   "lat": null,
-   "lon": null,
-   "precision": null,
-   "verdict": "likely sighting"
-  },
-  {
    "title": "More clown sightings reported in Salisbury",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcHFtWHVhZTRhUFNNV25NZ3dxUGtWdXZ5bXJBV0gza1Z2bTc3ZmdJNnVaRnF3VzFoMENJVkNCZldzXzB4QVg5M3ZxQWk2MVpSM1Jhc0QyQ0FwYk5abm5jdlRLVFJfdFJXck9pV1V4ZkdJc1hvYURyZks0bFZ5OHhucEt1LWtfRzI1SDBJdUJqUGo2MTlTZ1J1WHY2Tm1wUDl2M0E?oc=5",
    "snippet": "More clown sightings reported in Salisbury \u00a0\u00a0 DelmarvaNow.com",
@@ -1387,6 +1429,20 @@
    "lon": -84.51,
    "precision": "city",
    "verdict": "mention"
+  },
+  {
+   "title": "Pennsylvania Clown Sightings Linked To Stabbing, Harassment",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjgyWFZ0b21hZ0FBdk9DUzVEYXA5dnNvV1BLLVRVZUxMOXo2d2xyMUdOeTBYbFMzUGY5WVBXZHJPMk9Na3VaWXktbl9Ya1FKYzBSRzNaVDdfZW1OWUNJSlhXb2NtNjBQVS1TWGlnMzRCV3BxdHlfamsyeFp6V09KN3JFSFplQmswT0NacWxWV1BVeG1Qb1FCY0JpUENJWW93MnpB?oc=5",
+   "snippet": "Pennsylvania Clown Sightings Linked To Stabbing, Harassment \u00a0\u00a0 CBS News",
+   "source": "CBS News",
+   "date": "2016-09-28T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 6,
+   "place": "Pennsylvania",
+   "lat": 40.88,
+   "lon": -77.8,
+   "precision": "state",
+   "verdict": "possible sighting"
   },
   {
    "title": "Creepy Clown Spotted in Gainesville, Third Sighting in Florida",
@@ -1585,20 +1641,6 @@
    "verdict": "mention"
   },
   {
-   "title": "Alabama police make first arrest in string of clown-related threats",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVkwZzZwUDVxLXRXUy0xckRFSUpXbXlOQnV4NVNWS0FhQTMzSUdwTzRPMi1TcDBqX2J5M285OFA2Umtxa3BGUS1LTTBDSHVXU2tGdnhkYkJtUEZpWTNqb09aZEhOcnY3MHdnQlBCUno1MS1zdzV6QlA3ZGxXakVHT3A3RTFrcTZNTi1iZjc4TUI3MjAyTXROQw?oc=5",
-   "snippet": "Alabama police make first arrest in string of clown-related threats \u00a0\u00a0 KTVU",
-   "source": "KTVU",
-   "date": "2016-09-19T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 4,
-   "place": "Alabama",
-   "lat": 32.78,
-   "lon": -86.83,
-   "precision": "state",
-   "verdict": "mention"
-  },
-  {
    "title": "Police taking possible clown sightings seriously in Port Wentworth",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUU42UHVPUzdTdjFmUWpzeVRLZ2JWOUR1UzhULXhYZFhGZUJYR3NBa3BOLVdWYXVJQWZBbXR3a1BtZXF4Y1FHb1pQVGMtbHdaME52MnBhN09sQlRReHoyTXZKd3BsNktMd2cwRVZmLWxycnZmQ19RNUMtajRzY3BFMXpSWHhjYkk1LTRTaDZ4VzN3eDAwMnpPYWtLUzJQbzBxcUlKOWJ30gG4AUFVX3lxTE1ZTVRGOXpLbHFZTDRONHd4bFJ6LVlGTUo5R3h5YU1Ld0hpZ3dsSjRZOVpHaDlXTU1PNVlRcHZReG9CRVFYdVd2dC11RVItRjhia0NfSV9IY2VVNkdPX0J6TWswM0x6Mm5jd2ZJQnZlR1p1a2FLVDExYmFPMU9aUlhORnBYbGtZWnB3eWRCbzBQUDV6OU1SUi1uRndOR19GeXNoM25wdmYtV1lhU1RfclF5R0Vqc2JjRmg?oc=5",
    "snippet": "Police taking possible clown sightings seriously in Port Wentworth \u00a0\u00a0 WTOC",
@@ -1639,6 +1681,20 @@
    "lon": -83.44,
    "precision": "state",
    "verdict": "likely sighting"
+  },
+  {
+   "title": "Bogus 911 calls of clown sightings land two people behind bars",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdmRXRnpqTG5KSkJZaU02UHdoNkxrTS00ZmZkNGtwWVdpMjlVcFBKVmRwUFVmSHBrMUpQSDRESEZzRE1tLXdFMkdxOWpsYUJaOWtoU1I0RGRha3RfRFlpY1NMZGlfNTU0aTc2VVBXYUU5a08wTnlGYmJLYkJxUlJOWnpSMG9Eb3pJTEFQbWlYT012VXJLd1lTbUNVMUhLckYxb3pnVTZFZ3NOMkVXWTlrYi1XUnJLaGZMbWc?oc=5",
+   "snippet": "Bogus 911 calls of clown sightings land two people behind bars \u00a0\u00a0 11Alive.com",
+   "source": "11Alive.com",
+   "date": "2016-09-15T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 8,
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "precision": null,
+   "verdict": "possible sighting"
   },
   {
    "title": "'Creepy clown' sighting reported in southern West Virginia",
@@ -1697,20 +1753,6 @@
    "verdict": "possible sighting"
   },
   {
-   "title": "Man with machete chases after clown spotted near woods in Greensboro, North Carolina",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVlVXZG9aeTJfRTI1YV9WclFDSmRoV3UzaXFCZmVuYmZNRUVxbnY0ZnNzZWppekFsQUJTX0VSS1VaeGJjZkM2U0NqQnhaU0VJbm12RFNmZHdGQzFyRi1xUHBIaEY2ckdveE92T3lMX0pvdW9laXZ4emREeXAxa1d6MzZnVGtnMHo5eTFNQmljNWNtcXAycHdpQ3VJTXM5ek0tN2NIN1FNRHpZaXlvOUZxNTBrMGV2WnNqcENSSnI3MXc?oc=5",
-   "snippet": "Man with machete chases after clown spotted near woods in Greensboro, North Carolina \u00a0\u00a0 New York Daily News",
-   "source": "New York Daily News",
-   "date": "2016-09-07T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 4,
-   "place": "New York, NY",
-   "lat": 40.71,
-   "lon": -74.01,
-   "precision": "city",
-   "verdict": "mention"
-  },
-  {
    "title": "NC deputies warning people not to report false clown sightings",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZmpIYlhmSFo2RzFQOEV1aTB4NHR4b1FoQzRXZ1BMdUxQemt1TDZ1XzI1RkZxSzNhU3llektlVGFLQTNFQzVjUjZoQVlCYWkzMlh5YmF3SnY3Nlp6RnFpM0Z6N0Y1X2l1Vm1JMG40eWJTYzVGT2dBYzdhMUNLdlRCYWxMM0VUWHNucnBUdVBHaXNzUVM0aXViTW9aSUZRYXZfWjFKZzIzaXE1WENhQWJsdm5Vcno?oc=5",
    "snippet": "NC deputies warning people not to report false clown sightings \u00a0\u00a0 WSOC TV",
@@ -1723,6 +1765,20 @@
    "lon": null,
    "precision": null,
    "verdict": "likely sighting"
+  },
+  {
+   "title": "Man with machete chases after clown spotted near woods in Greensboro, North Carolina",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVlVXZG9aeTJfRTI1YV9WclFDSmRoV3UzaXFCZmVuYmZNRUVxbnY0ZnNzZWppekFsQUJTX0VSS1VaeGJjZkM2U0NqQnhaU0VJbm12RFNmZHdGQzFyRi1xUHBIaEY2ckdveE92T3lMX0pvdW9laXZ4emREeXAxa1d6MzZnVGtnMHo5eTFNQmljNWNtcXAycHdpQ3VJTXM5ek0tN2NIN1FNRHpZaXlvOUZxNTBrMGV2WnNqcENSSnI3MXc?oc=5",
+   "snippet": "Man with machete chases after clown spotted near woods in Greensboro, North Carolina \u00a0\u00a0 New York Daily News",
+   "source": "New York Daily News",
+   "date": "2016-09-07T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 4,
+   "place": "New York, NY",
+   "lat": 40.71,
+   "lon": -74.01,
+   "precision": "city",
+   "verdict": "mention"
   },
   {
    "title": "Police: Possible Clown Sighting in Lexington",
@@ -1795,20 +1851,6 @@
    "verdict": "possible sighting"
   },
   {
-   "title": "Police chief says clowns 'terrorizing public' will be arrested",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdUJrbXREVEt0eGZOUGtUMHRDMVRUNGxzbWs2M0hoT1JDVjg2MUhrdU9hWml0WnlPYXlxOW8wSXpydEUyYW1ySTA3Qy0yLVBlNTNWRVFDMkZObzJ4aDdfQjdSQW1FVnJYNkFUT1V1bk5XQzRxQ2c4cmNmdHR1Vl9NYkxZNWcweDQ1allPWEdGTGd3SDQ1a2VCTk1pY3FsWmlmZzJkV29XMWlqSEhLMEpwYi16cmZrU3V3?oc=5",
-   "snippet": "Police chief says clowns 'terrorizing public' will be arrested \u00a0\u00a0 Greenville Online",
-   "source": "Greenville Online",
-   "date": "2016-09-01T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 6,
-   "place": "Greenville, SC",
-   "lat": 34.85,
-   "lon": -82.39,
-   "precision": "city",
-   "verdict": "possible sighting"
-  },
-  {
    "title": "South Carolina clown sightings spreading across the state",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSzhpbXZvTEZPWXJqdnFSVUpSbEFUakIwTHF0LWplZ1lHR1phTGcwbXdMMXdESmxlNHRzYVozTWJ6TnJoS0VFMFZ2b2dWY1Y5dWdVQVZvRS0yd21DWnoxXzhlQXRWOUp2SkRUZ0hNVkN1UWFBQWN2aEV2cUdPd0ZTYXotZXVRLXE4WWYzWWthSlBlUHJRWThSTzFraVZPVkQtU0RlWUo4dzdGc2RuUnNqNlZRWVNOYWY4SnVYUEYweTZsSElaZEdpLUFTQUNXY3hnTlAzWTJfeVNhMHFQUFI0MEhONTdFLXZvdHhkN1huWDJScC1GODdWUg?oc=5",
    "snippet": "South Carolina clown sightings spreading across the state \u00a0\u00a0 fox61.com",
@@ -1820,6 +1862,20 @@
    "lat": 33.82,
    "lon": -80.94,
    "precision": "state",
+   "verdict": "possible sighting"
+  },
+  {
+   "title": "Police chief says clowns 'terrorizing public' will be arrested",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdUJrbXREVEt0eGZOUGtUMHRDMVRUNGxzbWs2M0hoT1JDVjg2MUhrdU9hWml0WnlPYXlxOW8wSXpydEUyYW1ySTA3Qy0yLVBlNTNWRVFDMkZObzJ4aDdfQjdSQW1FVnJYNkFUT1V1bk5XQzRxQ2c4cmNmdHR1Vl9NYkxZNWcweDQ1allPWEdGTGd3SDQ1a2VCTk1pY3FsWmlmZzJkV29XMWlqSEhLMEpwYi16cmZrU3V3?oc=5",
+   "snippet": "Police chief says clowns 'terrorizing public' will be arrested \u00a0\u00a0 Greenville Online",
+   "source": "Greenville Online",
+   "date": "2016-09-01T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 6,
+   "place": "Greenville, SC",
+   "lat": 34.85,
+   "lon": -82.39,
+   "precision": "city",
    "verdict": "possible sighting"
   },
   {
