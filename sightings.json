@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:17:05.263292+00:00",
+ "updated": "2026-12-17T21:45:33.600122+00:00",
  "count": 128,
  "items": [
   {
@@ -29,6 +29,20 @@
    "lon": -90.2,
    "precision": "city",
    "verdict": "mention"
+  },
+  {
+   "title": "Teen wearing clown costume arrested in East St. Louis fatal stabbing case",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMXk1aUMyNXVxNDFYTVhZWi1jeDhWTjFKckY3eDQwWTZGWmwyanpFODFCOTZDai1fVmpoTkwxZ2dsYmxKS2FrVWhQSDJETTYtNzRQSTJkempVNmdIVW1MaWYtU2V6NTNib19DaFRHOFZnNHJuTnI0M1poZ2VMMGxkS2lMbXhQeGc5Zl8ybHBKbGxKWkZLUkR0VUt2OHdUQdIBowFBVV95cUxNdkstZXZSa09LRWxFOGpSa0Znd1BFY2tIWTlJWVhzbmZ3b1QxMHBOY2JFZVNST2NlYk9sck9aSGd1eF90ZXY5OW1jVjBHNjBwSkVBZE9PSTUzekpWVjlEX1lKUUVBeThxdEViV0t4WnhONjZ4UVI2NTlHOEpRcWlYaDJ1M1F3M3NXSnAxd3NjR2NCTDZwS21VZE1oSnVlTHZjZnJj?oc=5",
+   "snippet": "Teen wearing clown costume arrested in East St. Louis fatal stabbing case \u00a0\u00a0 FOX4KC.com",
+   "source": "FOX4KC.com",
+   "date": "2026-08-05T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 7,
+   "place": "St. Louis, MO",
+   "lat": 38.63,
+   "lon": -90.2,
+   "precision": "city",
+   "verdict": "possible sighting"
   },
   {
    "title": "Teen Teen in clown costume arrested for murder after body found in roadway",
@@ -70,20 +84,6 @@
    "lat": null,
    "lon": null,
    "precision": null,
-   "verdict": "possible sighting"
-  },
-  {
-   "title": "Teen wearing clown costume arrested in East St. Louis fatal stabbing case",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeC1LSV9XbWlWSDlkbTYzSE1qTERvTmNZdkhwZHcwQ2hBekdkbV94R1JhbEpwNndDN3J5N0MwRzJOUEZYcXkzUHpoOHNjLVBLdjZpMkJPT3NxbWhJVE5XcHljaDVlWGlUNk5KanZISDRZcjczWkhaanhtREl6N2s3Nm11QjVoQdIBiwFBVV95cUxNSTQzQklQNngya0pJZTV3andnRG1UNXVIZUlyR1M4ampHc3NNcU9EbTZlS0pxcFlQZ2JPNFRZQi1Wem1qbkN1QTBFcFNLaGlFazZEODFjMnNlMjBVLUVBQVB2ZllBR3BuallxN0tpUk5rT2RFNzg1RDlNenlUY3UxQTcwMi1XbkZMNGRV?oc=5",
-   "snippet": "Teen wearing clown costume arrested in East St. Louis fatal stabbing case \u00a0\u00a0 FOX 2",
-   "source": "FOX 2",
-   "date": "2026-08-04T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 7,
-   "place": "St. Louis, MO",
-   "lat": 38.63,
-   "lon": -90.2,
-   "precision": "city",
    "verdict": "possible sighting"
   },
   {
@@ -153,6 +153,20 @@
    "place": "Las Vegas, NV",
    "lat": 36.17,
    "lon": -115.14,
+   "precision": "city",
+   "verdict": "mention"
+  },
+  {
+   "title": "Clown Wielding A Chainsaw Tackled By Local Resident, Arrested In Upstate New York",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNWV6MnpuU1RFNXo4SUp0UUNkamlqSWtpV3R3VTZKdEY2MmdNejMxZ2ZJZEJ3VVBpZjBhcEFXTmZEd0owVm5xNUlRajhtR1o1R214RUZwSFRRcDIyN0hrRm13Z19TNkJBLUZCZUNCaWZHanBidEpuVDV4b2pBNmZVZ3ZHM0lkQQ?oc=5",
+   "snippet": "Clown Wielding A Chainsaw Tackled By Local Resident, Arrested In Upstate New York \u00a0\u00a0 BroBible",
+   "source": "BroBible",
+   "date": "2025-05-08T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 4,
+   "place": "New York, NY",
+   "lat": 40.71,
+   "lon": -74.01,
    "precision": "city",
    "verdict": "mention"
   },
@@ -269,20 +283,6 @@
    "verdict": "possible sighting"
   },
   {
-   "title": "Boston Police report from anti-abortion 'Men's March': 18 people arrested after 'unlawful, riotous, tumultuous assembly'",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOak40VGNTclFKeUFrbk5rNEd5dlpJZkFnN1VjWkROYmhtN1MxblI1M2FJSldONDVSc1duY0ZkeFJNZDlqM0k5ODBFYVprUXNFLTkzandmb2VtOEpSNW5jWlVIdmhtOTNkRDYzV2dMeTdkaEpta2xRR2dUWGlQT0VaMlYyc3duSExrQVNTWE1ra0w2cnEtWGxTcy1heU5DenF5WUo2eHczZ1owWnZKSjBoVHNpME5KdzVOU0xvcjRxS1lTWTJXbHNGZlNLVDZ6a0c5VEwxOHg0bHRNanFpWGNRdWdtYzZSRFZQ?oc=5",
-   "snippet": "Boston Police report from anti-abortion 'Men's March': 18 people arrested after 'unlawful, riotous, tumultuous assembly' \u00a0\u00a0 Boston Herald",
-   "source": "Boston Herald",
-   "date": "2024-11-18T08:00:00+00:00",
-   "origin": "googlenews",
-   "score": 6,
-   "place": "Boston, MA",
-   "lat": 42.36,
-   "lon": -71.06,
-   "precision": "city",
-   "verdict": "possible sighting"
-  },
-  {
    "title": "Colorado girl fights back against would-be kidnapper in clown mask, police say",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDlMLTR4ZjNYckgxN1hQcUVDdGx5U3p5cUZheFdmNkZHV0NUQVpiTjZjS25yaVFablIyOG82dTlfdnlVNnl5c0RERUhMZHhMbWRkall3b3hOSTN1RDJRdm5RdjU5YUREQURmT0pRSm90ZWlFbXFsMi1mMFJwdHl3RnVZREFpanF1WnlSN2h3?oc=5",
    "snippet": "Colorado girl fights back against would-be kidnapper in clown mask, police say \u00a0\u00a0 The Guardian",
@@ -304,6 +304,20 @@
    "date": "2024-09-24T07:00:00+00:00",
    "origin": "googlenews",
    "score": 5,
+   "place": "Miami, FL",
+   "lat": 25.76,
+   "lon": -80.19,
+   "precision": "city",
+   "verdict": "mention"
+  },
+  {
+   "title": "Miami-Dade police respond to man dressed as a clown and holding a mallet on Palmetto",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmdDZmOWNoRi1vZ0FlbDBCUUNFaXFiX29FVlBnLVF2YlVyRlR6cEJhcUphUkVQMTZKUmxDOFdPSFZiSmZ1UDBkQWtfd2hvXzNLcVAzTlBjbS1SZzZDQ2pwTVh3MmcyQmx5SVB4Yk51ZWdCVy1m0gF0QVVfeXFMT1pKZmYybWZ5RUJZT19rMkhGSTdfc0VMaXk5ZWh2R3drOExkTExTRUwzcXZPMUh2NjljT3hpeDBEQnhGTU1RZmVqMlE3ZVVLSEVXN0Ztb1UwbWF1MDB3RktiWkxwYURmMVQtRnhQSl9BM1JJV3I?oc=5",
+   "snippet": "Miami-Dade police respond to man dressed as a clown and holding a mallet on Palmetto \u00a0\u00a0 Miami Herald",
+   "source": "Miami Herald",
+   "date": "2024-09-24T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 4,
    "place": "Miami, FL",
    "lat": 25.76,
    "lon": -80.19,
@@ -365,20 +379,6 @@
    "lon": null,
    "precision": null,
    "verdict": "possible sighting"
-  },
-  {
-   "title": "Machete-wielding clown arrested after drug deal gone wrong",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ3ljeW80LWdtVHdsZndiRDJOU2NXblByV0huYVFvWVNBQktIdDA1Wkc0UllwRVNOVTVzdTdmOTJtZl8ycm8tR0pjYjV3ZVY3RHpDd1dZNDhZUUFKelNlYVdwUjA0ZGtFN3lhOGVpUkZXTXRYRWNfZ3FlUHhoc0plMGVXa2lSZFE5eUJNdm1VVzlxNWc?oc=5",
-   "snippet": "Machete-wielding clown arrested after drug deal gone wrong \u00a0\u00a0 New York Post",
-   "source": "New York Post",
-   "date": "2021-10-23T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 4,
-   "place": "New York, NY",
-   "lat": 40.71,
-   "lon": -74.01,
-   "precision": "city",
-   "verdict": "mention"
   },
   {
    "title": "Clown sightings receive mixed reactions in Annandale, Minnesota",
@@ -633,20 +633,6 @@
    "verdict": "possible sighting"
   },
   {
-   "title": "Creepy clown sightings reported in Holyoke & Chicopee",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYmFuUmpCM0JGSlhVbWY5TmdqdTVDQUg1djhBTHFjRGNGNG1ZcXNmTEdHLVdGTnd4bWVWbUFrOXRGMzNMSXNUN3ZfVExpQy1SMzZ3RUVYQXptMVcyUzRsa3J4Y05HdnBMU1BIb20zaHh0UXVfdzVqTE9PZHV1OTU3MDlrWDHSAYoBQVVfeXFMTi0tY3dMREVNcC1yWS1VR3BISlY4YzdvdC1sZEJnX25Dek5MY0t1bFlabHRDRTVpLVVTZm9KZms3N1cyaWFHY0JYOWRCNVJsd1cxWlhWbkpaa3RsUnk2eHlNZTl2cnZ4SVlZU1VIeDFzWlRMMUpabksyemRVY3g0OVE2RmhsU1BWUUFR?oc=5",
-   "snippet": "Creepy clown sightings reported in Holyoke & Chicopee \u00a0\u00a0 WWLP",
-   "source": "WWLP",
-   "date": "2016-10-19T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 8,
-   "place": null,
-   "lat": null,
-   "lon": null,
-   "precision": null,
-   "verdict": "possible sighting"
-  },
-  {
    "title": "Target removes clown masks after series of creepy clown sightings",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSm1pWm0zTktnMWltTUR0UTA0UTY4TFMwejJUc3dSU0Y4N1JUdm12TFVQRjczdHZGaDdFenVDNEpiQXQtbDRnSW5CX21wWU9DR0ZSY240N2VPc1pmSjVxbE56Q0dvNXV2NFVhVDI3NTZqYU9aTUk4SDBRU0NKYnNSQmZLejVWWmRPLWZyS3picW1KNmZoWEM4Z0N6alY2ZTJpTUprcTR4N010UTQ?oc=5",
    "snippet": "Target removes clown masks after series of creepy clown sightings \u00a0\u00a0 News4JAX",
@@ -703,6 +689,20 @@
    "verdict": "likely sighting"
   },
   {
+   "title": "'Creepy clown' sighting reported at Boone High School in Orlando",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1c4Q3V0WktsV0haUjlqb3RvTHFMaDVpcW9FWE5ONldhV0pvbWxoalpST1lzWENfVHFmcUVUdEk1NXY0YkRlMEpFUW5QNUlkS2dEZFBBVTNCTTUzdG8xSi10aTVndG1uQnpsQkpsNkdpZjJjOWZsUW01N3ZKSmotMjBDUG9EdHcxMnpaUFN0NG9OQXl0bnQ2NHhLYlFjclJOaW5QbkRxMUlSOWhGSTNPcUNR0gHGAUFVX3lxTE1VLWVMWTBVMUMxOGRMNnZMQVhVQkNzRjFmaWw0RkZTZDFZdENQUUNnc1ZnczlHUU05YmY2cW9hQ2R4ZXJXaXVZYkE4cWlBcWNCT1hKaEIzdmFxcWZyTF9zTko0aHdtMFhGcnljSEVnWUVtQnJHNUxqV2N5SGRtQWZvdWpUdkxybllJNW5ITGlIc19oSU1PejU2RnNKZ0pyZ1luLUsxaWxkcHJTdXpMZ0puWXFFTjNpSVZDT3QyMFM0NW9Cb2JLQQ?oc=5",
+   "snippet": "'Creepy clown' sighting reported at Boone High School in Orlando \u00a0\u00a0 WDBO",
+   "source": "WDBO",
+   "date": "2016-10-11T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 5,
+   "place": "Orlando, FL",
+   "lat": 28.54,
+   "lon": -81.38,
+   "precision": "city",
+   "verdict": "mention"
+  },
+  {
    "title": "'Killer clown' sighted in Thornbury as police issue warning",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcjJxd3laMlc4Q2R6YkxxSFZHM2lxWGpGdE5pTHJBeDlCOUl3WkppQ29iU003MEZkMG1NbHg0b2RfNGFURldsSDFhSmc3a1ZkX1VjbnBQYk0ydXhsVzNjSDBscmlFTjhCXzJCUUNhUzJqNGhzdWFCeVVuYWNTZU51V2FUNXdLaVJfazNTV2VibFdBdXhTY3VDZzZsa3E4QThpYlBRRGJZMA?oc=5",
    "snippet": "'Killer clown' sighted in Thornbury as police issue warning \u00a0\u00a0 gazetteseries.co.uk",
@@ -729,20 +729,6 @@
    "lon": -87.63,
    "precision": "city",
    "verdict": "possible sighting"
-  },
-  {
-   "title": "Police: Gunman in clown costume shoots at Texas homeowner",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSjJXSzlmRVNEWkt3VXdWb1dMZHFLdkRqR1hMa2J0SFVZSzVBTDBjenNya3J1MURGZHpmaHNpT1VTLTZyOU90blZCRTRCZjFKZFlZU3NvWmhvMDRDZUtYS3pVVExTZ1hWd1B3dEx0dkMwLUVGd2hwQ2h0Z3VRRlV5V3NnWnpqNTRqMU9lV2RQU1lWcTdBSjI5RDhYb1Bqdw?oc=5",
-   "snippet": "Police: Gunman in clown costume shoots at Texas homeowner \u00a0\u00a0 WJLA",
-   "source": "WJLA",
-   "date": "2016-10-08T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 5,
-   "place": "Texas",
-   "lat": 31.47,
-   "lon": -99.33,
-   "precision": "state",
-   "verdict": "mention"
   },
   {
    "title": "Sheboygan police make arrest after scary clown sighting",
@@ -813,20 +799,6 @@
    "lon": -106.49,
    "precision": "city",
    "verdict": "likely sighting"
-  },
-  {
-   "title": "Texas School District on Lockdown After 2 Clown Sightings",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YSVZMZk5nUkNfSDQ0dE9TbUFKOUx2YjVzcmNUNG1xeGd5dW5kRHhONWF1Uk5Fak5JbVlRNlpDV25NU180MmVZWllmTzFPNWEwVGxUMlZrU1QzMUxlLVZkV1I1QQ?oc=5",
-   "snippet": "Texas School District on Lockdown After 2 Clown Sightings \u00a0\u00a0 Time Magazine",
-   "source": "Time Magazine",
-   "date": "2016-10-05T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 6,
-   "place": "Texas",
-   "lat": 31.47,
-   "lon": -99.33,
-   "precision": "state",
-   "verdict": "possible sighting"
   },
   {
    "title": "Creepy clown sightings reported in Northampton",
@@ -941,17 +913,17 @@
    "verdict": "likely sighting"
   },
   {
-   "title": "Clown Sightings in Lincoln",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzRk1GMHFYQWJRS1dBQUJxOE42MUlxMGFpaTFaT0pvLS1pYjlJanJtNmo1T3J5bGdUSXpCaXNGSFJhUWxuSnFWSEc2SzFudEpSeERqelZsY1BoaHk3QzZ3?oc=5",
-   "snippet": "Clown Sightings in Lincoln \u00a0\u00a0 KLKN-TV",
-   "source": "KLKN-TV",
+   "title": "Clown Sightings Reported Around the Region",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVnFCU0haemdUbzNCLUJFRE1lZUNSbGpPVjJ6QTlOMzVVSWNEMm1JODhONW9vZ3ZmSjB6X3NsQjNOVTFUV3pmeVNOd3FtQ1JTaWJSWXdIUm1mMUJDaWpsZkJmVHJqMlNtRTJZWXQ2b1h5TEowTjI1WDRhcFZ5Wk8wTFNhSdIBiAFBVV95cUxPcFFBV0t3bTlVUE5TYWJ4dHJiRFlsRWNYRnBHNnI4bXdxNy1KZlhwYVdVRjJiQTdlWlB1cGFQOG5YcW91Rm9OeE1fdFpoODVOT25IUWVDdzdfbkdWaTBpYWc5Mm1NYU5rVGRXTjFZcHVWTFVjRFdUZTVHWDFCeXYtLTRvLXg5OHBi?oc=5",
+   "snippet": "Clown Sightings Reported Around the Region \u00a0\u00a0 FOX40",
+   "source": "FOX40",
    "date": "2016-10-04T07:00:00+00:00",
    "origin": "googlenews",
-   "score": 6,
-   "place": "Lincoln, NE",
-   "lat": 40.81,
-   "lon": -96.7,
-   "precision": "city",
+   "score": 8,
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "precision": null,
    "verdict": "possible sighting"
   },
   {
@@ -1022,6 +994,20 @@
    "lat": 35.15,
    "lon": -90.05,
    "precision": "city",
+   "verdict": "possible sighting"
+  },
+  {
+   "title": "Southern California Finally Gets Some Creepy Clown Sightings Of Its Own",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wdmlXZXlSUVJOQVdyQUJOdUlGUzdnMWY5TldUeEp2dG5IM3gzQ0diYmRya3NnWDVZLURpeXZiOFRRR1dpSVhHbEdLMnNCaGlGeDFLN3NITm53WS1wSnhESVJkWDBHZTg?oc=5",
+   "snippet": "Southern California Finally Gets Some Creepy Clown Sightings Of Its Own \u00a0\u00a0 LAist",
+   "source": "LAist",
+   "date": "2016-10-04T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 6,
+   "place": "California",
+   "lat": 37.19,
+   "lon": -119.42,
+   "precision": "state",
    "verdict": "possible sighting"
   },
   {
@@ -1137,6 +1123,20 @@
    "verdict": "possible sighting"
   },
   {
+   "title": "Creepy clown sightings have made their way to Topeka",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVBxR3BvVU9IMTlhTHBkd2JDdEFzWHhDbjFTaEVwdWV3T3V3QjZOVzdxTDJ0UDEzdm4wNFdvSWRlTXN2S3c5Sy1Fd29LdXhkMXc0YXFUSm1YTFpGVkRCd2RUZmR4OXlFSi1iR3M1ZzhqZWdsNHc2WWRvaDNyZk84WjFPT3E0ZDRLOGxseDlnZlBtRUhDUDg4?oc=5",
+   "snippet": "Creepy clown sightings have made their way to Topeka \u00a0\u00a0 WIBW",
+   "source": "WIBW",
+   "date": "2016-10-03T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 6,
+   "place": "Topeka, KS",
+   "lat": 39.05,
+   "lon": -95.68,
+   "precision": "city",
+   "verdict": "possible sighting"
+  },
+  {
    "title": "Reports Of Creepy Clown Sightings Across North Texas",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWUdXdnBLV3h4VFlTTTRlS3dGOFMxQXl4LUwzLW43bWVQamllbEItOVNmWnBpbE1SMzc4R3NMZ1FiZERydVRfUVUxYzRvZHlUVHVxUk5TVnFXY2FxX29vQTdUWDhnTjBLVnl1c3BrSFlXSDFlNWNGZGU3OVUwV0p5NllFVUdjZjVXTG40c29FcUhRUQ?oc=5",
    "snippet": "Reports Of Creepy Clown Sightings Across North Texas \u00a0\u00a0 CBS News",
@@ -1161,6 +1161,20 @@
    "place": "Delaware",
    "lat": 39.0,
    "lon": -75.5,
+   "precision": "state",
+   "verdict": "possible sighting"
+  },
+  {
+   "title": "Internet rumors of \u2018creepy clown\u2019 sightings reach Idaho",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4bXlsczRJWFdhNnFOdEN6RlpqT09nVG84SWJXQXNBOHp2SmJNakd0ZllBQ3M1V1Q5ZlRfZGw1MG11MnFxODAyUWVkMlk5cXRLcE5fOUFVT3h6MERoNnNCcU9vOUNfMnkyQVFRSV9yU2nSAXBBVV95cUxPRTZvZ3Y1cWJKbkxpOTROSFZNUlZpZTFxdjdpbEhZNE0xbHBNbWlhUk1KRF9YcTh2Q3hoYWNYeVRETDRtMFNNbnFZU1l5WWhUalZYemw2R01sWjdSc3FyOGxyMjFfSHZkYmhwcXd0MnJr?oc=5",
+   "snippet": "Internet rumors of \u2018creepy clown\u2019 sightings reach Idaho \u00a0\u00a0 Idaho Statesman",
+   "source": "Idaho Statesman",
+   "date": "2016-10-02T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 6,
+   "place": "Idaho",
+   "lat": 44.39,
+   "lon": -114.66,
    "precision": "state",
    "verdict": "possible sighting"
   },
@@ -1333,6 +1347,20 @@
    "verdict": "mention"
   },
   {
+   "title": "York College sends out safety notice after several reports of clown sightings",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdFNNX204VzZzVDZ5Y2kzTVFUeTZXdmU5MFNKRnFXbGlPQlo2bmxCdVlLN29kUHdWaFpSN3VSUmRKalJqU2dQdlo1SUZWbDJUUXcxSm80MzRfLXBiVUxZRS1Sc2lBUlB1VlZtV3BQMXlRek9wUUFObzlYZndOQ3l4Mm9RdWVyTjlvM2RvOW9seVJQREp6QWgySjI0ZS1LSWJreHcySjZteW1QX3E0TUxCVnFkZUc1ZGcza2VWcDMyM2tDYW9teUFPRzVCMVR4NzBtb2dRdE41UWVXWDNIQ2Z6WGFLUkNERU9xMWUzWmR6VTFnQ3NjSHctTzlMbVc?oc=5",
+   "snippet": "York College sends out safety notice after several reports of clown sightings \u00a0\u00a0 FOX43",
+   "source": "FOX43",
+   "date": "2016-09-27T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 8,
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "precision": null,
+   "verdict": "possible sighting"
+  },
+  {
    "title": "Salisbury police report clown sightings",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQckZSeWp5Qjl5SVNBZjJDczdwYXJMTE9SeUxXQTNYVFY2elBYTUJDTzVJMEo4V0RqZDE0WFVxUDdUdkh3WWkwNDJhVU9FSmRGaXNJZEVFdWEzZXE5VWhtbEhzUlpHbFAyS0lzbmd2MHZRMVNSWjl4dnZVWkJVdWhPa1FFQlVyMnVubGZ1Q1V6cTRIWFNWdDQ0SjdpLUtzLVp3b1NqOUNZOXlyNWhwOTFKTFJWR2c?oc=5",
    "snippet": "Salisbury police report clown sightings \u00a0\u00a0 DelmarvaNow.com",
@@ -1385,20 +1413,6 @@
    "place": "Florida",
    "lat": 28.63,
    "lon": -82.45,
-   "precision": "state",
-   "verdict": "possible sighting"
-  },
-  {
-   "title": "Man in clown mask arrested for meth, 'taunting' store clerk",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWG1qT1ZKOVBrNWNBb0NHTlM3ZHJvcmxkd1hQYzNmUFFEY09yUXNVMk4zM3RhZ19Oa0NjRFB5R2lRaTNsNkVrTEp2bGMwU2U4OThmMTl2REtwSW1yclhGVmtldEVoV0xyd0NIX3FSR0wwSW1SSGtjOFphQmMxSjdISkt3dTNvaDJJMDVjc1F2c3lrVkVfeTN0cUl30gGsAUFVX3lxTE5oaWU1b05kVV9kOHdyMVIxS2VBM3ZCWWJ4R01tMThVbVBIaVBlcWJJaXhCeDdfTWVzMkMtTDhSUE53ZnlMOTdRRHpDUWZGaXNTaWRnWmdzLVVTVUhRQXFBTDhndHJmeHhnM3UySEl2Zk9jR3RwRjV6TzEyTXZLa1ViWVVGRWhCY0RhMmV5UDRpdzRTNS1XZENROUVRRmNoU0tBNXR4dzlteHM5UE0?oc=5",
-   "snippet": "Man in clown mask arrested for meth, 'taunting' store clerk \u00a0\u00a0 K8 News | Jonesboro, Arkansas",
-   "source": "K8 News | Jonesboro, Arkansas",
-   "date": "2016-09-26T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 6,
-   "place": "Arkansas",
-   "lat": 34.9,
-   "lon": -92.44,
    "precision": "state",
    "verdict": "possible sighting"
   },
@@ -1555,20 +1569,6 @@
    "lon": -123.03,
    "precision": "city",
    "verdict": "possible sighting"
-  },
-  {
-   "title": "North Carolina man arrested for bogus clown sighting: police",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR25qSGV1ZFdWU1BJZ2dCNWpnblFFUEpPR0lEanlrb0EycV9uRFdIbUNiLUU5MGZ1OVN6SnZaTHJwN1N5WldEMmRvZGctLS1nRTlxcHlvajBMTkwtRUVaMkZrRWxMZTNOR3JxdHp2REh6QWZObkI5cndvTl83eFRLWU8xVFhTeEN3WDRBam1sbVhDWExFa1NjYtIBoAFBVV95cUxQNG1CWHh0eHVQV0RjSnRlZ2NDcWl1RHdoOVdLZWsyRHlXWEJwcmxvVl9zX3dGSFhUR3BSVlhBZmlncTZTMUVHVG1HYUFiaXNJWjFJb3Fna3BoaVFJd2o1ejZ4V0k2YlZhdVpUbXlUaTR4dF90SUlUbnVmd2cyZmp4bERnMy1qeGh0bzdjbl81ekVCaFVJNXlFeW5TcjNTeklH?oc=5",
-   "snippet": "North Carolina man arrested for bogus clown sighting: police \u00a0\u00a0 Raw Story",
-   "source": "Raw Story",
-   "date": "2016-09-09T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 9,
-   "place": "North Carolina",
-   "lat": 35.63,
-   "lon": -79.81,
-   "precision": "state",
-   "verdict": "likely sighting"
   },
   {
    "title": "3 more creepy clown sightings reported in North Carolina",
