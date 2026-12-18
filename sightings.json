@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T11:55:46.014895+00:00",
- "count": 127,
+ "updated": "2026-12-18T17:18:54.085393+00:00",
+ "count": 132,
  "items": [
   {
    "title": "Los Angeles County Sheriff's Department. . Repost from Los Angeles County Sheriff Robert Luna:\n\nThank you to @ABC7LA for giving me the opportunity today to discuss my continued approach on strengthening policies within the department and providing safety tips to keep the community safe during this holiday season.\n \nPublic safety, accountability, and community trust remain my top priorities. From banning deputy gangs and cliques to creating clear avenues to report misconduct, we are committed to raising standards and transparency across the Department.\n \nAs we head into the holiday season, we're reminding residents to stay vigilant, protect their homes and practice safe shopping. We want to make sure that if you're out shopping, your packages aren't left out in the open, you utilize a credit card instead of a debit card and be very vigilant about your surroundings. If at any time you believe there's anybody suspicious who's following you or following somebody else, call the police right",
@@ -238,6 +238,20 @@
    "lat": 28.63,
    "lon": -82.45,
    "precision": "state",
+   "verdict": "mention"
+  },
+  {
+   "title": "Palm Bay, Florida police arrest man dressed as clown",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPM2pBZmJKYjEwMVJfWVJ2MjJNOFNfUHR2dTExak9heWNBMGYtdFE3WkdLVi1HdFBySlRaUXkyeEdYczZoMXVuNU1qdVpWVkJFWGhpedIBWkFVX3lxTE02WldDWGg2RmNNSUlKWVhSTEdVSWFXR2tLc3RCOHEtaUhoS0Y3SFNNUmNzT29VWkpjY3phMDNNcHMyLU1meGh5aHluQXZTanFoR1RDZndnemZYZw?oc=5",
+   "snippet": "Palm Bay, Florida police arrest man dressed as clown \u00a0\u00a0 FOX 35 Orlando",
+   "source": "FOX 35 Orlando",
+   "date": "2025-03-27T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 4,
+   "place": "Orlando, FL",
+   "lat": 28.54,
+   "lon": -81.38,
+   "precision": "city",
    "verdict": "mention"
   },
   {
@@ -505,20 +519,6 @@
    "lon": -75.17,
    "precision": "city",
    "verdict": "possible sighting"
-  },
-  {
-   "title": "Massapequa teen with clown costume arrested on weapon charges, police say",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUgtZnJlaXAta1BtbUhGelR3RzJINnZLRDFMX2VLMzlfbXppeXJCY1pvRkhBUFU0NFVCU3pYNEk0cENsU0sxX1JVLUhKUmNtc2ZpX21HQzM5cTZEdmROOWgtSXRER3lrb080eEVIWUdCNUFFNUQ5d1Vuc2xKNFhkcXI5LTRqS3Rt?oc=5",
-   "snippet": "Massapequa teen with clown costume arrested on weapon charges, police say \u00a0\u00a0 Newsday",
-   "source": "Newsday",
-   "date": "2018-09-05T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 9,
-   "place": null,
-   "lat": null,
-   "lon": null,
-   "precision": null,
-   "verdict": "likely sighting"
   },
   {
    "title": "Man dressed as clown arrested for sleeping in a stranger's bedroom in Vermont",
@@ -941,10 +941,10 @@
    "verdict": "likely sighting"
   },
   {
-   "title": "Clown Sightings Reported Around the Region",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVnFCU0haemdUbzNCLUJFRE1lZUNSbGpPVjJ6QTlOMzVVSWNEMm1JODhONW9vZ3ZmSjB6X3NsQjNOVTFUV3pmeVNOd3FtQ1JTaWJSWXdIUm1mMUJDaWpsZkJmVHJqMlNtRTJZWXQ2b1h5TEowTjI1WDRhcFZ5Wk8wTFNhSdIBiAFBVV95cUxPcFFBV0t3bTlVUE5TYWJ4dHJiRFlsRWNYRnBHNnI4bXdxNy1KZlhwYVdVRjJiQTdlWlB1cGFQOG5YcW91Rm9OeE1fdFpoODVOT25IUWVDdzdfbkdWaTBpYWc5Mm1NYU5rVGRXTjFZcHVWTFVjRFdUZTVHWDFCeXYtLTRvLXg5OHBi?oc=5",
-   "snippet": "Clown Sightings Reported Around the Region \u00a0\u00a0 FOX40",
-   "source": "FOX40",
+   "title": "Clown sightings reported in Odessa",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdWZ3a2E1RThQRDBSQ1EtZkZpV1dlQlNDNmZ5MlNiZk9HZ2d5QlpVcnlEUFAxNzlhMFdQdEFvSlhwdGpCa3JpZ1FZOFNDZG15VTdTTU1iemdaMG5FMGFJcEg2OUMyU2stUnQycGg3WWl3YXpqOHdRM21scEtCYXZOSllRaldXcU5CU3lVZFpXRUpNZlF4ZFhYZUFPWkp4bHUxQ0FwYVJvd0FlMVlZWDk0eS0zOUMxYTlxTlFLWA?oc=5",
+   "snippet": "Clown sightings reported in Odessa \u00a0\u00a0 newswest9.com",
+   "source": "newswest9.com",
    "date": "2016-10-04T07:00:00+00:00",
    "origin": "googlenews",
    "score": 8,
@@ -955,10 +955,10 @@
    "verdict": "possible sighting"
   },
   {
-   "title": "Clown sightings reported in Odessa",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdWZ3a2E1RThQRDBSQ1EtZkZpV1dlQlNDNmZ5MlNiZk9HZ2d5QlpVcnlEUFAxNzlhMFdQdEFvSlhwdGpCa3JpZ1FZOFNDZG15VTdTTU1iemdaMG5FMGFJcEg2OUMyU2stUnQycGg3WWl3YXpqOHdRM21scEtCYXZOSllRaldXcU5CU3lVZFpXRUpNZlF4ZFhYZUFPWkp4bHUxQ0FwYVJvd0FlMVlZWDk0eS0zOUMxYTlxTlFLWA?oc=5",
-   "snippet": "Clown sightings reported in Odessa \u00a0\u00a0 newswest9.com",
-   "source": "newswest9.com",
+   "title": "Clown Sightings Reported Around the Region",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVnFCU0haemdUbzNCLUJFRE1lZUNSbGpPVjJ6QTlOMzVVSWNEMm1JODhONW9vZ3ZmSjB6X3NsQjNOVTFUV3pmeVNOd3FtQ1JTaWJSWXdIUm1mMUJDaWpsZkJmVHJqMlNtRTJZWXQ2b1h5TEowTjI1WDRhcFZ5Wk8wTFNhSdIBiAFBVV95cUxPcFFBV0t3bTlVUE5TYWJ4dHJiRFlsRWNYRnBHNnI4bXdxNy1KZlhwYVdVRjJiQTdlWlB1cGFQOG5YcW91Rm9OeE1fdFpoODVOT25IUWVDdzdfbkdWaTBpYWc5Mm1NYU5rVGRXTjFZcHVWTFVjRFdUZTVHWDFCeXYtLTRvLXg5OHBi?oc=5",
+   "snippet": "Clown Sightings Reported Around the Region \u00a0\u00a0 FOX40",
+   "source": "FOX40",
    "date": "2016-10-04T07:00:00+00:00",
    "origin": "googlenews",
    "score": 8,
@@ -1235,6 +1235,20 @@
    "verdict": "possible sighting"
   },
   {
+   "title": "Police: \"Creepy clown\" sightings are no laughing matter",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX1dpNWRWcmx3ZzBCRmJuUGlZc3Zfbk10N0tVVDdYQXJxbG8xbVFYR0NUWVdhSjdqd3VvTFBCUk9vTEtuN05BbHZZa2dMR0dQQ3g3QnQ3QnlVNU1NWkEzZmhhVjZSUE94QWo4UWY1dzJ6YzZLSkF5aV9vQUEzeDU0dm1sQ3RDUm9xanc?oc=5",
+   "snippet": "Police: \"Creepy clown\" sightings are no laughing matter \u00a0\u00a0 13wham.com",
+   "source": "13wham.com",
+   "date": "2016-09-30T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 8,
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "precision": null,
+   "verdict": "possible sighting"
+  },
+  {
    "title": "Pasco Sheriff, Schools Issue Warning About Clown Sightings",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFNlVGgwcWl1cnI0YzdRbTZkQ1dnR0xMYjdCcGpZSThqSXM4Unp1djBybTRKd0xnZXVwOFhscnRHbDVxSk45dEhHa0MwMnFOQzRVbUFMQkFkc0h0emNDSTJlZnpsWVgxSFk4OUt4Qmo3b3dWcjZiUm1KVVZ0MktuWTYtRERxLTIzT3EtN3RNekRWMDFYMFdUMV9R?oc=5",
    "snippet": "Pasco Sheriff, Schools Issue Warning About Clown Sightings \u00a0\u00a0 WUSF",
@@ -1359,6 +1373,20 @@
    "lon": -94.63,
    "precision": "city",
    "verdict": "mention"
+  },
+  {
+   "title": "York College sends out safety notice after several reports of clown sightings",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdFNNX204VzZzVDZ5Y2kzTVFUeTZXdmU5MFNKRnFXbGlPQlo2bmxCdVlLN29kUHdWaFpSN3VSUmRKalJqU2dQdlo1SUZWbDJUUXcxSm80MzRfLXBiVUxZRS1Sc2lBUlB1VlZtV3BQMXlRek9wUUFObzlYZndOQ3l4Mm9RdWVyTjlvM2RvOW9seVJQREp6QWgySjI0ZS1LSWJreHcySjZteW1QX3E0TUxCVnFkZUc1ZGcza2VWcDMyM2tDYW9teUFPRzVCMVR4NzBtb2dRdE41UWVXWDNIQ2Z6WGFLUkNERU9xMWUzWmR6VTFnQ3NjSHctTzlMbVc?oc=5",
+   "snippet": "York College sends out safety notice after several reports of clown sightings \u00a0\u00a0 FOX43",
+   "source": "FOX43",
+   "date": "2016-09-27T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 8,
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "precision": null,
+   "verdict": "possible sighting"
   },
   {
    "title": "Salisbury police report clown sightings",
@@ -1599,6 +1627,20 @@
    "verdict": "likely sighting"
   },
   {
+   "title": "Stop reporting fake clown sightings near schools, deputies warn",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXE4cWRPYkJqQjg0bTJZeTBmUGd6T1FRbHkxLXVRemVCWmZFSlVjejZMRWRZcTJfbHhCN1Z1MWFGNE5UZ1lTSElPUWhTZ0JiSTJQWThpOEtFcFBJdTRybTQ4UDM3TGVYU0U3bnpKNm96dnBvZjVaZU12VHhVaWhvcFdwMnV4UG5OYl9kQU1tdWM2dThrd0JKTkJBd0NFTVc4V3lLUlRxZFRXbDjSAb8BQVVfeXFMTmo4VlBNZjY2ZnFnbzlwaEJGNjJRSEVTanFPM2hHc0lHVWJGekUxS05oaDMxU3h6ZXRTWDBtVlI2REFwSEpkWGxMWW5FeGtwOW5qRUpQR1FlRlNhV2p0U09uT09fSzVzQ1NOZk9SN1d2TnhyeThOcnFlMDJaNG1mbVNYTk9GSjlQcXhYSjZsMVE5VTR5WUdOLUliQXRGcmFwV2I0Nno3elF0ZlFmaEFNa2dFSW53akJGRGZRSkVDTFk?oc=5",
+   "snippet": "Stop reporting fake clown sightings near schools, deputies warn \u00a0\u00a0 Boston 25 News",
+   "source": "Boston 25 News",
+   "date": "2016-09-07T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 10,
+   "place": "Boston, MA",
+   "lat": 42.36,
+   "lon": -71.06,
+   "precision": "city",
+   "verdict": "likely sighting"
+  },
+  {
    "title": "Man with machete chases after clown spotted near woods in Greensboro, North Carolina",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVlVXZG9aeTJfRTI1YV9WclFDSmRoV3UzaXFCZmVuYmZNRUVxbnY0ZnNzZWppekFsQUJTX0VSS1VaeGJjZkM2U0NqQnhaU0VJbm12RFNmZHdGQzFyRi1xUHBIaEY2ckdveE92T3lMX0pvdW9laXZ4emREeXAxa1d6MzZnVGtnMHo5eTFNQmljNWNtcXAycHdpQ3VJTXM5ek0tN2NIN1FNRHpZaXlvOUZxNTBrMGV2WnNqcENSSnI3MXc?oc=5",
    "snippet": "Man with machete chases after clown spotted near woods in Greensboro, North Carolina \u00a0\u00a0 New York Daily News",
@@ -1609,6 +1651,20 @@
    "place": "New York, NY",
    "lat": 40.71,
    "lon": -74.01,
+   "precision": "city",
+   "verdict": "mention"
+  },
+  {
+   "title": "Police: Possible Clown Sighting in Lexington",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTUhWM1dxWmR0ZXJweTFYbmFlbWpGSVEwTVBoV0FqWFFpeUg3YkJxU1dLVXlWVUpyaHZvazhDX0ZsN0U4M0VONXlpRENFRTEtT295SmpUSFF1TGs0MWk2ME00S29oMFhrMzlOc0VVTjJFXy1MY2NjRUpKVG1vdVBQRG9pZ19aTGlTYUNnZktVcVUtU01DV1hvejIzaTZ2UQ?oc=5",
+   "snippet": "Police: Possible Clown Sighting in Lexington \u00a0\u00a0 WLTX",
+   "source": "WLTX",
+   "date": "2016-09-06T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 5,
+   "place": "Lexington, KY",
+   "lat": 38.04,
+   "lon": -84.5,
    "precision": "city",
    "verdict": "mention"
   },
@@ -1669,20 +1725,6 @@
    "verdict": "possible sighting"
   },
   {
-   "title": "South Carolina clown sightings spreading across the state",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSzhpbXZvTEZPWXJqdnFSVUpSbEFUakIwTHF0LWplZ1lHR1phTGcwbXdMMXdESmxlNHRzYVozTWJ6TnJoS0VFMFZ2b2dWY1Y5dWdVQVZvRS0yd21DWnoxXzhlQXRWOUp2SkRUZ0hNVkN1UWFBQWN2aEV2cUdPd0ZTYXotZXVRLXE4WWYzWWthSlBlUHJRWThSTzFraVZPVkQtU0RlWUo4dzdGc2RuUnNqNlZRWVNOYWY4SnVYUEYweTZsSElaZEdpLUFTQUNXY3hnTlAzWTJfeVNhMHFQUFI0MEhONTdFLXZvdHhkN1huWDJScC1GODdWUg?oc=5",
-   "snippet": "South Carolina clown sightings spreading across the state \u00a0\u00a0 fox61.com",
-   "source": "fox61.com",
-   "date": "2016-09-01T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 6,
-   "place": "South Carolina",
-   "lat": 33.82,
-   "lon": -80.94,
-   "precision": "state",
-   "verdict": "possible sighting"
-  },
-  {
    "title": "Police chief says clowns 'terrorizing public' will be arrested",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdUJrbXREVEt0eGZOUGtUMHRDMVRUNGxzbWs2M0hoT1JDVjg2MUhrdU9hWml0WnlPYXlxOW8wSXpydEUyYW1ySTA3Qy0yLVBlNTNWRVFDMkZObzJ4aDdfQjdSQW1FVnJYNkFUT1V1bk5XQzRxQ2c4cmNmdHR1Vl9NYkxZNWcweDQ1allPWEdGTGd3SDQ1a2VCTk1pY3FsWmlmZzJkV29XMWlqSEhLMEpwYi16cmZrU3V3?oc=5",
    "snippet": "Police chief says clowns 'terrorizing public' will be arrested \u00a0\u00a0 Greenville Online",
@@ -1694,6 +1736,20 @@
    "lat": 34.85,
    "lon": -82.39,
    "precision": "city",
+   "verdict": "possible sighting"
+  },
+  {
+   "title": "South Carolina clown sightings spreading across the state",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSzhpbXZvTEZPWXJqdnFSVUpSbEFUakIwTHF0LWplZ1lHR1phTGcwbXdMMXdESmxlNHRzYVozTWJ6TnJoS0VFMFZ2b2dWY1Y5dWdVQVZvRS0yd21DWnoxXzhlQXRWOUp2SkRUZ0hNVkN1UWFBQWN2aEV2cUdPd0ZTYXotZXVRLXE4WWYzWWthSlBlUHJRWThSTzFraVZPVkQtU0RlWUo4dzdGc2RuUnNqNlZRWVNOYWY4SnVYUEYweTZsSElaZEdpLUFTQUNXY3hnTlAzWTJfeVNhMHFQUFI0MEhONTdFLXZvdHhkN1huWDJScC1GODdWUg?oc=5",
+   "snippet": "South Carolina clown sightings spreading across the state \u00a0\u00a0 fox61.com",
+   "source": "fox61.com",
+   "date": "2016-09-01T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 6,
+   "place": "South Carolina",
+   "lat": 33.82,
+   "lon": -80.94,
+   "precision": "state",
    "verdict": "possible sighting"
   },
   {
@@ -1778,6 +1834,20 @@
    "lat": null,
    "lon": null,
    "precision": null,
+   "verdict": "possible sighting"
+  },
+  {
+   "title": "Police Arrest Man Accused of Raping Girl While Dressed as a Clown",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OMlV3LWY1X3dGY1drNzRNUmZvLXdRM1NJQmZ1OVQ0S292bWE4SUl3R291akN4Y0hrOTJfZDVpQ3lVZXlNUDJmRzhOSUVKZlI0MEk5RDhwRVBsOF9nNmVxb0Z6WVVYS0phZ0h5OHRiY3XSAXhBVV95cUxPWC1aSE1IVGxoYVlQUlpwQ1NscGxQY1VCOU9HUEFzRlI0c1hoMDdTakNERGVpemlkcjRzUy1yd1FKemJPM1JFMDBDOXV0XzJNSjc0YXpZdGQ0Tk5xRFNJWi1RNXdKX05GVUx1VElTQzhnOG9LelpKSTU?oc=5",
+   "snippet": "Police Arrest Man Accused of Raping Girl While Dressed as a Clown \u00a0\u00a0 NBC Los Angeles",
+   "source": "NBC Los Angeles",
+   "date": "2011-03-25T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 6,
+   "place": "Los Angeles, CA",
+   "lat": 34.05,
+   "lon": -118.24,
+   "precision": "city",
    "verdict": "possible sighting"
   }
  ]
