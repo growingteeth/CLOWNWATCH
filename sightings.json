@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T16:44:03.441651+00:00",
- "count": 132,
+ "updated": "2026-12-20T21:01:43.322014+00:00",
+ "count": 136,
  "items": [
   {
    "title": "Los Angeles County Sheriff's Department. . Repost from Los Angeles County Sheriff Robert Luna:\n\nThank you to @ABC7LA for giving me the opportunity today to discuss my continued approach on strengthening policies within the department and providing safety tips to keep the community safe during this holiday season.\n \nPublic safety, accountability, and community trust remain my top priorities. From banning deputy gangs and cliques to creating clear avenues to report misconduct, we are committed to raising standards and transparency across the Department.\n \nAs we head into the holiday season, we're reminding residents to stay vigilant, protect their homes and practice safe shopping. We want to make sure that if you're out shopping, your packages aren't left out in the open, you utilize a credit card instead of a debit card and be very vigilant about your surroundings. If at any time you believe there's anybody suspicious who's following you or following somebody else, call the police right",
@@ -59,20 +59,6 @@
    "verdict": "possible sighting"
   },
   {
-   "title": "Clown Costume Killing: Police Arrest Teen In Slaying| Illinois Patch",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTE1CcGdHTGk4T0YtYmFQY2JVelYya3UxT2ZkbnUtVW5SRWs2RVk2Y1Y5WV8yeFFOYVgxUk15eGtZa0Vzd2RHOG9ySGM3V1FCSjJSem9wMzRSS2tGQUtTWG9LencyRGVtbTFnLVhCMmtGRXhZRmxnV0tPaFBLUlFmQkplRGtTZW10akthdmdHQUxOREk1dlNwVjNsT09QaU5EZnc?oc=5",
-   "snippet": "Clown Costume Killing: Police Arrest Teen In Slaying| Illinois Patch \u00a0\u00a0 Patch",
-   "source": "Patch",
-   "date": "2026-08-05T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 7,
-   "place": "Illinois",
-   "lat": 40.1,
-   "lon": -89.2,
-   "precision": "state",
-   "verdict": "possible sighting"
-  },
-  {
    "title": "Teen Teen in clown costume arrested for murder after body found in roadway",
    "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPenlEelpNQWlwZVJFb0ZNVzM1c3Y4UkE5Ni1JTWdlTkNvM2RPRjZHMG5nRGFWT2pqd3lTU2diaWsxUlktN0hJLW5ZcVZPeWQ0SDBhdmMxUWk3VlJsdGZJZjFBdEctbkF0MGpONzZYUDRnT3p5Y2xLclNuRU1vZHBtaWtXYlcwS29yaHlIWXpxY1dzcDctano5dG9HVFdTVXBoUC02NUxQcC1MeU5La0pvME0zTFVRMllOMU9EbHNTSG9qel9PMFZ3YlNWR0NmZUl4QmNqY1Q1Z1NUVl9tc0p5VzIzS28tYzNURmZnSzdwd2M5d1k0T3JhY2F2ejlsUW5JWjVybDZKY2JaVmdRWEJvUlozSjJwMC1qWVVVVDFZdmw5VFFDSGJyUjlDSDd0TFNQcGF6QW5HSjJzaUZOWWczUVZ5OTlra3FCZ3NYbFJ6bnBmeFdJbndlS0N5dF9yRmxzNXUtOG04Y2hEd3FoeW51b1Rsc0w4WWJqYkpvTkhWNlFEd2NJWnJkZDJuLXBpSHVtMGQ4NThLanI3WTBFczVDSGN3?oc=5",
    "snippet": "Teen Teen in clown costume arrested for murder after body found in roadway \u00a0\u00a0 WKRC",
@@ -84,6 +70,20 @@
    "lat": null,
    "lon": null,
    "precision": null,
+   "verdict": "possible sighting"
+  },
+  {
+   "title": "Clown Costume Killing: Police Arrest Teen In Slaying| Illinois Patch",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTE1CcGdHTGk4T0YtYmFQY2JVelYya3UxT2ZkbnUtVW5SRWs2RVk2Y1Y5WV8yeFFOYVgxUk15eGtZa0Vzd2RHOG9ySGM3V1FCSjJSem9wMzRSS2tGQUtTWG9LencyRGVtbTFnLVhCMmtGRXhZRmxnV0tPaFBLUlFmQkplRGtTZW10akthdmdHQUxOREk1dlNwVjNsT09QaU5EZnc?oc=5",
+   "snippet": "Clown Costume Killing: Police Arrest Teen In Slaying| Illinois Patch \u00a0\u00a0 Patch",
+   "source": "Patch",
+   "date": "2026-08-05T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 7,
+   "place": "Illinois",
+   "lat": 40.1,
+   "lon": -89.2,
+   "precision": "state",
    "verdict": "possible sighting"
   },
   {
@@ -325,6 +325,20 @@
    "verdict": "mention"
   },
   {
+   "title": "Miami-Dade police respond to man dressed as a clown and holding a mallet on Palmetto",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmdDZmOWNoRi1vZ0FlbDBCUUNFaXFiX29FVlBnLVF2YlVyRlR6cEJhcUphUkVQMTZKUmxDOFdPSFZiSmZ1UDBkQWtfd2hvXzNLcVAzTlBjbS1SZzZDQ2pwTVh3MmcyQmx5SVB4Yk51ZWdCVy1m0gF0QVVfeXFMT1pKZmYybWZ5RUJZT19rMkhGSTdfc0VMaXk5ZWh2R3drOExkTExTRUwzcXZPMUh2NjljT3hpeDBEQnhGTU1RZmVqMlE3ZVVLSEVXN0Ztb1UwbWF1MDB3RktiWkxwYURmMVQtRnhQSl9BM1JJV3I?oc=5",
+   "snippet": "Miami-Dade police respond to man dressed as a clown and holding a mallet on Palmetto \u00a0\u00a0 Miami Herald",
+   "source": "Miami Herald",
+   "date": "2024-09-24T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 4,
+   "place": "Miami, FL",
+   "lat": 25.76,
+   "lon": -80.19,
+   "precision": "city",
+   "verdict": "mention"
+  },
+  {
    "title": "Recent Oakland murder suspect was dressed as a clown when he shot his victim, police say",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUGVkS3ZVT2FIcmx2QlMySllHSnJGc016SjRfcDJGM1RVV19kdmhZVkJ2SHBLamtCQWd2MEVGQ0hqS0tQa3Ezdi1QWEFnaUJ1MkNjSGpZdVQyNm1HMS1TcG91WDg1UXI5NThicjlZb0wtNjh0LXZPd3RTekppQWhyUllNTkZXV1VPQXFDSE1URTBLTUtVWGQtTzdZWDh1TkRIdXE3b0o4SWdIQi1yMWxBZTM1cUNmXy1SVDdKbktLYVJDTm1BYXc?oc=5",
    "snippet": "Recent Oakland murder suspect was dressed as a clown when he shot his victim, police say \u00a0\u00a0 The Mercury News",
@@ -381,6 +395,20 @@
    "verdict": "possible sighting"
   },
   {
+   "title": "Miscellaneous (police record)",
+   "url": "https://www.dallasopendata.com/d/qv6i-rri7",
+   "snippet": "7624 INDIAN SPRINGS RD Single Family Residence - Occupied \u2014 mo: BACKPACK W/ CLOWN MASK  INSIDE",
+   "source": "Dallas, TX Open Data",
+   "date": "2022-09-18T11:34:39+00:00",
+   "origin": "socrata",
+   "place": "Dallas, TX",
+   "lat": 32.95136,
+   "lon": -96.7774,
+   "precision": "city",
+   "score": 4,
+   "verdict": "mention"
+  },
+  {
    "title": "4 arrested in Mountain Home, Ark., in kidnapping case; police say one wore clown mask",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUUNDaE9nZW1NNG15TG1LX19lRC1NQVZ1NlNyVWQ5TlNjWVlUMXlKdGRvQlNLcFpnUmgxQlI0cVZ1VFYxYWRmTXdNX25xLVlJZzExNFg2Y3BycFFLQmxTVlJMTV9rM2h0bnd2c0hjTVJ1azdvZW5YbnZWbFd1TTNuaWZB0gGWAUFVX3lxTE9xWnZnN094THh3N1hTM1dBYXNHa1hPb05pWndDTENETkJwejFCQmE0cDBkS0NqTjdWbl9qc3c5RmVmYzY4VlZGYVM0bnVnUWNMck9ocy1nS0xjTHZPQWFEaXJzemc2WDJDb0lOS2pBaHhKZnRxT2tXVU9LbjU3REZvM2p5Q0lPazZyekJVTXJLckMtTkFjZw?oc=5",
    "snippet": "4 arrested in Mountain Home, Ark., in kidnapping case; police say one wore clown mask \u00a0\u00a0 KY3",
@@ -392,20 +420,6 @@
    "lat": null,
    "lon": null,
    "precision": null,
-   "verdict": "possible sighting"
-  },
-  {
-   "title": "Man in Clown Mask Arrested For Making Bomb Threat at Las Vegas Airport",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM1VTSDFSbU1hQ1JXUUx1LUpHa3A4ZDZ4WVVVS3F4Sk5FcHM2V3FlMm9LcTAtX3NlQjJST2VfZHVaa1dvSVNZc0lrMXdMazBNdHBZZktyaEV3MUxoLUw3czhwNS1WY0VTblkwMkRVUE9EWkRVaDM0c3NuenE0eDBSSUQ3Q3o3Qm04MVUwOURkazJWbGxUalBoUDh5TmVnUkhGanlNeUpDT0VEWXc2UERkV2UtX3MyQQ?oc=5",
-   "snippet": "Man in Clown Mask Arrested For Making Bomb Threat at Las Vegas Airport \u00a0\u00a0 Newsweek",
-   "source": "Newsweek",
-   "date": "2021-12-10T08:00:00+00:00",
-   "origin": "googlenews",
-   "score": 6,
-   "place": "Las Vegas, NV",
-   "lat": 36.17,
-   "lon": -115.14,
-   "precision": "city",
    "verdict": "possible sighting"
   },
   {
@@ -885,6 +899,20 @@
    "verdict": "mention"
   },
   {
+   "title": "40 - Other (police record)",
+   "url": "https://www.dallasopendata.com/d/qv6i-rri7",
+   "snippet": "6714 AMERICAN WAY Single Family Residence - Occupied \u2014 mo: SUSPECT MADE THREATS OVER THE PHONE IN A \"CLOWN VOICE\"",
+   "source": "Dallas, TX Open Data",
+   "date": "2016-10-04T17:47:09+00:00",
+   "origin": "socrata",
+   "place": "Dallas, TX",
+   "lat": 32.66679,
+   "lon": -96.88411,
+   "precision": "city",
+   "score": 4,
+   "verdict": "mention"
+  },
+  {
    "title": "Hysteria erupts over reports of late-night clown sighting, police say no actual clown reported",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yQXpPNWp4Q0NtZzZ3UzhwSGNRZ3dlOGltVXVwMUZqWjdVTlk0eFZEXy1QS1IzckRVUjYxQjA1V291bWliRjdYdVFXUDJCMF9pRzYxbF9XY0hCT1VCbFN1dVdMSGpVcGVhY2tjVUhpS0x4dGtEUlNkbENCMW1OUmc?oc=5",
    "snippet": "Hysteria erupts over reports of late-night clown sighting, police say no actual clown reported \u00a0\u00a0 Elon News Network",
@@ -1037,6 +1065,20 @@
    "lon": -93.5,
    "precision": "state",
    "verdict": "possible sighting"
+  },
+  {
+   "title": "Police investigate after multiple clown sightings reported in NH",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOTBSNW1yR05DOUdfWWJrek5lbGU4b3ViWUFNVXhxSTFXMHNXOEZja2EyZkUweEFra3JwQ3MxZ0RzLU81N1pkZEc2TmJGbFgxbDNGeVRCWkxxVXFvVm5vVkhxVnBZVndpUzlHYmVsNlFxdFdYVlFjdUFFRXBfN0Uwa2hyQ1FaNjl6NWgzVWlOSGhFaWRROG56c2U3RlVhRVVDSmlB?oc=5",
+   "snippet": "Police investigate after multiple clown sightings reported in NH \u00a0\u00a0 WMUR",
+   "source": "WMUR",
+   "date": "2016-10-04T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 10,
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "precision": null,
+   "verdict": "likely sighting"
   },
   {
    "title": "Sheboygan police on alert for creepy clown sightings",
@@ -1516,9 +1558,9 @@
   },
   {
    "title": "Alabama police make first arrest in string of clown-related threats",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0FJaHFYdW9LdmdLU21RM2VxNkdkRVRHWWZzM1gwcGs4ampybWFsNWphT1p0MnJpd0h4SGVHUjhhZ0NmMGQwbFBmQXlveDZkcTQyalV6T1ZzbzVMMmJwT1JadHFKVEExM3FaWi1ZZUtRaUdTOHg5cUZORXluWUVOd0FCanFSdlNnYW5wYzhua3RsREppaEhSR1RwZ9IBoAFBVV95cUxQbEdub1BBdk9UOThXSmNtLTRtUDJSaGVPQmt4dnBDQUticGptX0VPa195S2lLMWhpb29NOE5VYVZCekZoR2lsSVlMWU5EaW5tLTllRmZQUGpQNGdTaU9sRU9uRy1XcmdIY3NWQ2xkRUZZT19pN19zdjRiLVRWMFgzeE5vaFRla0o3NUVBYzFxeF9ROHlHdHVTektQNmJlZ3VY?oc=5",
-   "snippet": "Alabama police make first arrest in string of clown-related threats \u00a0\u00a0 FOX 5 DC",
-   "source": "FOX 5 DC",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVkwZzZwUDVxLXRXUy0xckRFSUpXbXlOQnV4NVNWS0FhQTMzSUdwTzRPMi1TcDBqX2J5M285OFA2Umtxa3BGUS1LTTBDSHVXU2tGdnhkYkJtUEZpWTNqb09aZEhOcnY3MHdnQlBCUno1MS1zdzV6QlA3ZGxXakVHT3A3RTFrcTZNTi1iZjc4TUI3MjAyTXROQw?oc=5",
+   "snippet": "Alabama police make first arrest in string of clown-related threats \u00a0\u00a0 KTVU",
+   "source": "KTVU",
    "date": "2016-09-19T07:00:00+00:00",
    "origin": "googlenews",
    "score": 4,
@@ -1736,6 +1778,20 @@
    "lat": 33.82,
    "lon": -80.94,
    "precision": "state",
+   "verdict": "possible sighting"
+  },
+  {
+   "title": "Police chief says clowns 'terrorizing public' will be arrested",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdUJrbXREVEt0eGZOUGtUMHRDMVRUNGxzbWs2M0hoT1JDVjg2MUhrdU9hWml0WnlPYXlxOW8wSXpydEUyYW1ySTA3Qy0yLVBlNTNWRVFDMkZObzJ4aDdfQjdSQW1FVnJYNkFUT1V1bk5XQzRxQ2c4cmNmdHR1Vl9NYkxZNWcweDQ1allPWEdGTGd3SDQ1a2VCTk1pY3FsWmlmZzJkV29XMWlqSEhLMEpwYi16cmZrU3V3?oc=5",
+   "snippet": "Police chief says clowns 'terrorizing public' will be arrested \u00a0\u00a0 Greenville Online",
+   "source": "Greenville Online",
+   "date": "2016-09-01T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 6,
+   "place": "Greenville, SC",
+   "lat": 34.85,
+   "lon": -82.39,
+   "precision": "city",
    "verdict": "possible sighting"
   },
   {
