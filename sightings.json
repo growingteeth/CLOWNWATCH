@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:26:49.209831+00:00",
+ "updated": "2026-12-26T04:20:25.835165+00:00",
  "count": 130,
  "items": [
   {
@@ -73,20 +73,6 @@
    "verdict": "possible sighting"
   },
   {
-   "title": "Police arrest teen in clown costume accused of murder",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYzNKMHU4bW0xNzZObF9rdXlJQmI2R19mZjZiYXRXM3ZwWnFNTFV2TXpFMmF6bXhjVTZ3dkk1X0pZNXRpOXVTZTVHNWk2OW9LcUNkbHQ2WkpDZEd4SFZSVm5wSVhxRXhUQmxGY19xa29qVEItRERSd2MyTVA2UV9QNDRjQ3lnUDA?oc=5",
-   "snippet": "Police arrest teen in clown costume accused of murder \u00a0\u00a0 WITN",
-   "source": "WITN",
-   "date": "2026-08-04T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 7,
-   "place": null,
-   "lat": null,
-   "lon": null,
-   "precision": null,
-   "verdict": "possible sighting"
-  },
-  {
    "title": "Teen in clown costume accused of East St. Louis murder now in custody, police say",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHEyTDBsQmM3ZG84ZFhpcDM3dGlZNGY5WHl1ZVhFS3FJZnh0QW1nUFM2TF8tZ2xTN2daVlpLNG9senpGZWlSSzVaZXN4Q2ZlQWJCU2RKR003ZHNYZ0hmSVJXME94Vm5tMUVMTThqeDhGSmxPZ0FVb2QxQklaUkdwVW4wa3RnRFZvNXp6SUdyZDFHa2pUUnF1R0JzSHRyYVNQZkR2b3lzZFAybWJlQncw?oc=5",
    "snippet": "Teen in clown costume accused of East St. Louis murder now in custody, police say \u00a0\u00a0 KMOV",
@@ -99,6 +85,20 @@
    "lon": -90.2,
    "precision": "city",
    "verdict": "mention"
+  },
+  {
+   "title": "Police arrest teen in clown costume accused of murder",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYzNKMHU4bW0xNzZObF9rdXlJQmI2R19mZjZiYXRXM3ZwWnFNTFV2TXpFMmF6bXhjVTZ3dkk1X0pZNXRpOXVTZTVHNWk2OW9LcUNkbHQ2WkpDZEd4SFZSVm5wSVhxRXhUQmxGY19xa29qVEItRERSd2MyTVA2UV9QNDRjQ3lnUDA?oc=5",
+   "snippet": "Police arrest teen in clown costume accused of murder \u00a0\u00a0 WITN",
+   "source": "WITN",
+   "date": "2026-08-04T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 7,
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "precision": null,
+   "verdict": "possible sighting"
   },
   {
    "title": "Teen wearing clown costume arrested in East St. Louis fatal stabbing case",
@@ -661,6 +661,20 @@
    "verdict": "possible sighting"
   },
   {
+   "title": "UPDATE:Reported clown sighting in West Fargo",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbVpyY01la25QQndjY1FQLWRtLXhUcm5CV0NmVERiaElQNHNaMnNRWHJ0UVR2empnU2hMRFQ5Nk13SGpRX1AyQTU1RVJlaHBoX1N6aVpvNjBHcC1SX0RfcHlHNVI5eG1oNjNxSGU0LU9SZkwyOTFGWXlOREdxNE02YlZkV2NjR1FoZ2dhWWZMYmJqd0VSSGNXNXJSY1Y?oc=5",
+   "snippet": "UPDATE:Reported clown sighting in West Fargo \u00a0\u00a0 Valley News Live",
+   "source": "Valley News Live",
+   "date": "2016-10-28T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 5,
+   "place": "Fargo, ND",
+   "lat": 46.88,
+   "lon": -96.79,
+   "precision": "city",
+   "verdict": "mention"
+  },
+  {
    "title": "Clown sightings concerning students, parents, and police",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeDdVMHdwLXBkR2pKbllQbTZPTjhqSW1jU1BUUnZmVGY0a2JrV19mWEtWRk1HMmFHSEhKcUJQQndrYlNSR290aVpWRkpQaVY1NTlJSVZDVVVsQzZ1UGd5dVk2U0l6eTB2dE1Rcl9qY0gzclFEZzFWSUwxNkZSMVFLTU5kVdIBiAFBVV95cUxNSU5SSEFrTnlaNS15ckFlNnkyTnNpb1BBY19JRjBtajJRTHFNRWN0TlNQWVh5dVE1c3pjUHJzcDltNllqdnBsQ1oyWW82QmlGOUdfWV9Ocl9YY3huWVRybk4zZU43QzI2aDV6NjhFeGxKc1JMSVRmQllEaWVyMElSOVc2MHk1amRV?oc=5",
    "snippet": "Clown sightings concerning students, parents, and police \u00a0\u00a0 WREG.com",
@@ -729,20 +743,6 @@
    "lon": null,
    "precision": null,
    "verdict": "possible sighting"
-  },
-  {
-   "title": "'Killer clown' sightings in UK trigger police warning",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKR09RVWJ1ai1SdDFUVmo2a2xtWDlLU1doRm4teHRNaXJZaXBSMm53MVE5VFQ3Mk1acnNXSGxyUTZsd2FTcklhczk4TVFlbUNaSW9DSE1DWWZxUQ?oc=5",
-   "snippet": "'Killer clown' sightings in UK trigger police warning \u00a0\u00a0 The Guardian",
-   "source": "The Guardian",
-   "date": "2016-10-11T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 10,
-   "place": null,
-   "lat": null,
-   "lon": null,
-   "precision": null,
-   "verdict": "likely sighting"
   },
   {
    "title": "False reports surface of SJ clown sightings",
@@ -969,20 +969,6 @@
    "verdict": "likely sighting"
   },
   {
-   "title": "Clown Sightings Reported Around the Region",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVnFCU0haemdUbzNCLUJFRE1lZUNSbGpPVjJ6QTlOMzVVSWNEMm1JODhONW9vZ3ZmSjB6X3NsQjNOVTFUV3pmeVNOd3FtQ1JTaWJSWXdIUm1mMUJDaWpsZkJmVHJqMlNtRTJZWXQ2b1h5TEowTjI1WDRhcFZ5Wk8wTFNhSdIBiAFBVV95cUxPcFFBV0t3bTlVUE5TYWJ4dHJiRFlsRWNYRnBHNnI4bXdxNy1KZlhwYVdVRjJiQTdlWlB1cGFQOG5YcW91Rm9OeE1fdFpoODVOT25IUWVDdzdfbkdWaTBpYWc5Mm1NYU5rVGRXTjFZcHVWTFVjRFdUZTVHWDFCeXYtLTRvLXg5OHBi?oc=5",
-   "snippet": "Clown Sightings Reported Around the Region \u00a0\u00a0 FOX40",
-   "source": "FOX40",
-   "date": "2016-10-04T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 8,
-   "place": null,
-   "lat": null,
-   "lon": null,
-   "precision": null,
-   "verdict": "possible sighting"
-  },
-  {
    "title": "Clown sightings reported in Odessa",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdWZ3a2E1RThQRDBSQ1EtZkZpV1dlQlNDNmZ5MlNiZk9HZ2d5QlpVcnlEUFAxNzlhMFdQdEFvSlhwdGpCa3JpZ1FZOFNDZG15VTdTTU1iemdaMG5FMGFJcEg2OUMyU2stUnQycGg3WWl3YXpqOHdRM21scEtCYXZOSllRaldXcU5CU3lVZFpXRUpNZlF4ZFhYZUFPWkp4bHUxQ0FwYVJvd0FlMVlZWDk0eS0zOUMxYTlxTlFLWA?oc=5",
    "snippet": "Clown sightings reported in Odessa \u00a0\u00a0 newswest9.com",
@@ -1015,6 +1001,20 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTXVwaUNfOS00ZncybDVZakNXSkh0WWRlaXdqbkJVTVVFVm42TlVEaE5UekI1S3VGc1lPZXdHdWl6NTNNZENKeVZWbHBkM2pnWi1TQThTOXZ2UkFiTFV2Zmt2MGpNVVVHMHBCcEMxVXJLTmllTE4tTmt2WHpTNkpsMFNiVlZ2V21LNmNQT1hTZTN3Rmg4MlJRREZNZWZPVFFCUzJQdmJoSGxWTlllZjNSYUJ1VU5lQmZCalg3R2R3?oc=5",
    "snippet": "Temecula Becomes Latest City To Join Nationwide Wave Of Reported Clown Sightings \u00a0\u00a0 CBS News",
    "source": "CBS News",
+   "date": "2016-10-04T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 8,
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "precision": null,
+   "verdict": "possible sighting"
+  },
+  {
+   "title": "Clown Sightings Reported Around the Region",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVnFCU0haemdUbzNCLUJFRE1lZUNSbGpPVjJ6QTlOMzVVSWNEMm1JODhONW9vZ3ZmSjB6X3NsQjNOVTFUV3pmeVNOd3FtQ1JTaWJSWXdIUm1mMUJDaWpsZkJmVHJqMlNtRTJZWXQ2b1h5TEowTjI1WDRhcFZ5Wk8wTFNhSdIBiAFBVV95cUxPcFFBV0t3bTlVUE5TYWJ4dHJiRFlsRWNYRnBHNnI4bXdxNy1KZlhwYVdVRjJiQTdlWlB1cGFQOG5YcW91Rm9OeE1fdFpoODVOT25IUWVDdzdfbkdWaTBpYWc5Mm1NYU5rVGRXTjFZcHVWTFVjRFdUZTVHWDFCeXYtLTRvLXg5OHBi?oc=5",
+   "snippet": "Clown Sightings Reported Around the Region \u00a0\u00a0 FOX40",
+   "source": "FOX40",
    "date": "2016-10-04T07:00:00+00:00",
    "origin": "googlenews",
    "score": 8,
@@ -1683,20 +1683,6 @@
    "verdict": "possible sighting"
   },
   {
-   "title": "Police chief says clowns 'terrorizing public' will be arrested",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdUJrbXREVEt0eGZOUGtUMHRDMVRUNGxzbWs2M0hoT1JDVjg2MUhrdU9hWml0WnlPYXlxOW8wSXpydEUyYW1ySTA3Qy0yLVBlNTNWRVFDMkZObzJ4aDdfQjdSQW1FVnJYNkFUT1V1bk5XQzRxQ2c4cmNmdHR1Vl9NYkxZNWcweDQ1allPWEdGTGd3SDQ1a2VCTk1pY3FsWmlmZzJkV29XMWlqSEhLMEpwYi16cmZrU3V3?oc=5",
-   "snippet": "Police chief says clowns 'terrorizing public' will be arrested \u00a0\u00a0 Greenville Online",
-   "source": "Greenville Online",
-   "date": "2016-09-01T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 6,
-   "place": "Greenville, SC",
-   "lat": 34.85,
-   "lon": -82.39,
-   "precision": "city",
-   "verdict": "possible sighting"
-  },
-  {
    "title": "South Carolina clown sightings spreading across the state",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSzhpbXZvTEZPWXJqdnFSVUpSbEFUakIwTHF0LWplZ1lHR1phTGcwbXdMMXdESmxlNHRzYVozTWJ6TnJoS0VFMFZ2b2dWY1Y5dWdVQVZvRS0yd21DWnoxXzhlQXRWOUp2SkRUZ0hNVkN1UWFBQWN2aEV2cUdPd0ZTYXotZXVRLXE4WWYzWWthSlBlUHJRWThSTzFraVZPVkQtU0RlWUo4dzdGc2RuUnNqNlZRWVNOYWY4SnVYUEYweTZsSElaZEdpLUFTQUNXY3hnTlAzWTJfeVNhMHFQUFI0MEhONTdFLXZvdHhkN1huWDJScC1GODdWUg?oc=5",
    "snippet": "South Carolina clown sightings spreading across the state \u00a0\u00a0 fox61.com",
@@ -1708,6 +1694,20 @@
    "lat": 33.82,
    "lon": -80.94,
    "precision": "state",
+   "verdict": "possible sighting"
+  },
+  {
+   "title": "Police chief says clowns 'terrorizing public' will be arrested",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdUJrbXREVEt0eGZOUGtUMHRDMVRUNGxzbWs2M0hoT1JDVjg2MUhrdU9hWml0WnlPYXlxOW8wSXpydEUyYW1ySTA3Qy0yLVBlNTNWRVFDMkZObzJ4aDdfQjdSQW1FVnJYNkFUT1V1bk5XQzRxQ2c4cmNmdHR1Vl9NYkxZNWcweDQ1allPWEdGTGd3SDQ1a2VCTk1pY3FsWmlmZzJkV29XMWlqSEhLMEpwYi16cmZrU3V3?oc=5",
+   "snippet": "Police chief says clowns 'terrorizing public' will be arrested \u00a0\u00a0 Greenville Online",
+   "source": "Greenville Online",
+   "date": "2016-09-01T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 6,
+   "place": "Greenville, SC",
+   "lat": 34.85,
+   "lon": -82.39,
+   "precision": "city",
    "verdict": "possible sighting"
   },
   {
@@ -1782,7 +1782,7 @@
   },
   {
    "title": "Man dressed as clown arrested at Waffle House for smoking meth",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRXNNWHB2V0p4VURBZlkzRkktSG12czNaOHVHbGI1aWl0ZHZCQ2xwQ3BrdEtFMlloMUxaMDhya2FEczJnczJBZ2pjaWZuVnB2aEh6YXhLd25mMTdVM05zdU0wZ3NOOWlGSFU3QUZpYmphRXdVMi0yLVZrUjNHd1lIWEF6Z0U2a082YmxWNzBZQzZ2OUtTNW5xdjhTMA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRXNNWHB2V0p4VURBZlkzRkktSG12czNaOHVHbGI1aWl0ZHZCQ2xwQ3BrdEtFMlloMUxaMDhya2FEczJnczJBZ2pjaWZuVnB2aEh6YXhLd25mMTdVM05zdU0wZ3NOOWlGSFU3QUZpYmphRXdVMi0yLVZrUjNHd1lIWEF6Z0U2a082YmxWNzBZQzZ2OUtTNW5xdjhTMNIBoAFBVV95cUxNWl9TRmNOZGtuaVU5VWNrbW1qSTNxYUhwLXZlVHJ5Z253S1JaR1l1LWF4YVd0VkY1SzltNGpSdndGeExYMGd2N3JQOUxDSHBvS0YwYXd3TnNTblpuSVFaM3B6d2szWXNLY2l6eGhwbHVpOGJBdnlVajVLUUVZNktYc3NMYVNMc29nQjBSakhMU1J1WUFkWkRmWHRST0NvMll6?oc=5",
    "snippet": "Man dressed as clown arrested at Waffle House for smoking meth \u00a0\u00a0 FOX 5 Atlanta",
    "source": "FOX 5 Atlanta",
    "date": "2016-03-03T08:00:00+00:00",
