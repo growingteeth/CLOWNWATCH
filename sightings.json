@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T03:59:20.100491+00:00",
- "count": 131,
+ "updated": "2026-12-27T12:35:13.288948+00:00",
+ "count": 130,
  "items": [
   {
    "title": "Man dressed as clown spotted prowling near primary school prompting police response",
@@ -43,20 +43,6 @@
    "lon": -89.2,
    "precision": "state",
    "verdict": "mention"
-  },
-  {
-   "title": "Teen Teen in clown costume arrested for murder after body found in roadway",
-   "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPenlEelpNQWlwZVJFb0ZNVzM1c3Y4UkE5Ni1JTWdlTkNvM2RPRjZHMG5nRGFWT2pqd3lTU2diaWsxUlktN0hJLW5ZcVZPeWQ0SDBhdmMxUWk3VlJsdGZJZjFBdEctbkF0MGpONzZYUDRnT3p5Y2xLclNuRU1vZHBtaWtXYlcwS29yaHlIWXpxY1dzcDctano5dG9HVFdTVXBoUC02NUxQcC1MeU5La0pvME0zTFVRMllOMU9EbHNTSG9qel9PMFZ3YlNWR0NmZUl4QmNqY1Q1Z1NUVl9tc0p5VzIzS28tYzNURmZnSzdwd2M5d1k0T3JhY2F2ejlsUW5JWjVybDZKY2JaVmdRWEJvUlozSjJwMC1qWVVVVDFZdmw5VFFDSGJyUjlDSDd0TFNQcGF6QW5HSjJzaUZOWWczUVZ5OTlra3FCZ3NYbFJ6bnBmeFdJbndlS0N5dF9yRmxzNXUtOG04Y2hEd3FoeW51b1Rsc0w4WWJqYkpvTkhWNlFEd2NJWnJkZDJuLXBpSHVtMGQ4NThLanI3WTBFczVDSGN3?oc=5",
-   "snippet": "Teen Teen in clown costume arrested for murder after body found in roadway \u00a0\u00a0 WKRC",
-   "source": "WKRC",
-   "date": "2026-08-05T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 7,
-   "place": null,
-   "lat": null,
-   "lon": null,
-   "precision": null,
-   "verdict": "possible sighting"
   },
   {
    "title": "Clown Costume Killing: Police Arrest Teen In Slaying| Illinois Patch",
@@ -141,20 +127,6 @@
    "lon": -122.33,
    "precision": "city",
    "verdict": "possible sighting"
-  },
-  {
-   "title": "2 clowns arrested after brandishing guns, harassing women in north Seattle",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWEhGRWdMbmZrSDlUTFJ0VFUyRXFnOFZEanJEb3BKb1N1TE1aUjE2dmQ0bG5KMnhfRUh1aGNWcExuS3RwX2lSZDBWQWp3c2l6Y3lyemEzblo1SWF5dVN1TlRZbzZQTk9SLXA3SGp1aFAxaDN4TkFmRVZRM200ZWFkclR2MjN1VndLS2ltLWVSUFZTSHZkNFJmZ1l3VUxTZGtyX0ROeWx6cW1qTVBwZXZ3VW1Id2Q4WVY3dEJyWWhkQzdnRUFpLUMtR013?oc=5",
-   "snippet": "2 clowns arrested after brandishing guns, harassing women in north Seattle \u00a0\u00a0 KOMO",
-   "source": "KOMO",
-   "date": "2025-09-15T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 4,
-   "place": "Seattle, WA",
-   "lat": 47.61,
-   "lon": -122.33,
-   "precision": "city",
-   "verdict": "mention"
   },
   {
    "title": "Upstate clown sightings reported in 2016",
@@ -952,6 +924,20 @@
    "lat": null,
    "lon": null,
    "precision": null,
+   "verdict": "possible sighting"
+  },
+  {
+   "title": "\u2018Scary clown sightings\u2019 affecting real clown business in Memphis",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQVRYSW5qMmU0aFZqNjc3VWdOTkZ1OFhvUmkydEItUHV3ZER3VXV3VFhCR043Q2plUUE3enZoZnVLNmp0VEVfbUFGSmRPVlZyTWRmX2FuYUlwUFYzYnFyeTNORnRtT25PQ1gwTk5aMjdQajlEY1NQSXJMQkVnZkVDVHJwWWI0Smt4b0Z5S1RR0gGTAUFVX3lxTFA1aVRnZU9BSHhMX3NReFhqdGlrTWU1OHNvUy1lWWFPSHJ0TWdabHJrb0RydGtmcHF3U2poX2FTS0NrNG0yVnN1bnpBQUVveVZSMzEyRkVVaUhla3pVV0Z2RnRiOTVKc0YzM3k4QXlrWFpmV0pCMm4xQmtTMk9ydnpnZWwxTExjX2RnMV9sZzBsVHZ4QQ?oc=5",
+   "snippet": "\u2018Scary clown sightings\u2019 affecting real clown business in Memphis \u00a0\u00a0 WREG.com",
+   "source": "WREG.com",
+   "date": "2016-10-04T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 6,
+   "place": "Memphis, TN",
+   "lat": 35.15,
+   "lon": -90.05,
+   "precision": "city",
    "verdict": "possible sighting"
   },
   {
