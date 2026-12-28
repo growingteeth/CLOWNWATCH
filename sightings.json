@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:50:45.091712+00:00",
+ "updated": "2026-12-28T04:27:27.635558+00:00",
  "count": 130,
  "items": [
   {
@@ -59,6 +59,20 @@
    "verdict": "possible sighting"
   },
   {
+   "title": "Police arrest teen in clown costume accused of murder",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY1J3UGF5NzFROGNDMjJyWUE0OGlVVEpsRlM5Slh3T2RDVTZta2I2cmFFYzU0SjFUbXpVcjlSaS1ySHFZSzdpVC0wU3d1TDZqb0pHVGNSY0VLU0pMNEFRZ1F4UDNyeDI3OHVkMHR4M09DSGJzaVNmbUp1Vy0tdXNGeE1LZzIxS2lELXgzbVZaVWJ1T0xza2N3akpUdHdoNUhy?oc=5",
+   "snippet": "Police arrest teen in clown costume accused of murder \u00a0\u00a0 KKCO 11 News",
+   "source": "KKCO 11 News",
+   "date": "2026-08-04T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 7,
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "precision": null,
+   "verdict": "possible sighting"
+  },
+  {
    "title": "Teen in clown costume accused of East St. Louis murder now in custody, police say",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHEyTDBsQmM3ZG84ZFhpcDM3dGlZNGY5WHl1ZVhFS3FJZnh0QW1nUFM2TF8tZ2xTN2daVlpLNG9senpGZWlSSzVaZXN4Q2ZlQWJCU2RKR003ZHNYZ0hmSVJXME94Vm5tMUVMTThqeDhGSmxPZ0FVb2QxQklaUkdwVW4wa3RnRFZvNXp6SUdyZDFHa2pUUnF1R0JzSHRyYVNQZkR2b3lzZFAybWJlQncw?oc=5",
    "snippet": "Teen in clown costume accused of East St. Louis murder now in custody, police say \u00a0\u00a0 KMOV",
@@ -71,20 +85,6 @@
    "lon": -90.2,
    "precision": "city",
    "verdict": "mention"
-  },
-  {
-   "title": "Police arrest teen in clown costume accused of murder",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObmdReUVfYmdDSGVWSU1XMVhlSk9fVFF3MVY2ZVFVSy1BdVJyc1NwYXhzNUdFbTZsTEVxdGdRR09QVkVJdDdaOWZDRm5RSGNjNmU1dWZ6VzkxWXNDV09uQXFPSWNyM1duQjE3N0ZHUmVUbDk3ckx3cFIyUU5UMzlieXdWZTdfbFo5UlJ2UGpJRHNON0FGaUhV?oc=5",
-   "snippet": "Police arrest teen in clown costume accused of murder \u00a0\u00a0 Atlanta News First",
-   "source": "Atlanta News First",
-   "date": "2026-08-04T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 7,
-   "place": "Atlanta, GA",
-   "lat": 33.75,
-   "lon": -84.39,
-   "precision": "city",
-   "verdict": "possible sighting"
   },
   {
    "title": "Teen wearing clown costume arrested in East St. Louis fatal stabbing case",
@@ -350,6 +350,20 @@
    "lat": null,
    "lon": null,
    "precision": null,
+   "verdict": "possible sighting"
+  },
+  {
+   "title": "Police Arrest Victorville Man Wearing Clown Mask Accused of Sexually Assaulting Women",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVFhMR2ZpcVBxeElqNzVtSExzVE9kTThwN2lBeXNBTktmRW9uR21ZVzdWTmhzWC1MNHY1ZUhwalg4a1BZYXp1WDBZNnB1VGJGNk9LYm04ZFdIVElpNUp5REREYjUwRVp1TnFOUFdRWnRURUY3UFl0Vl9MUHAxZzZDX2ExR0FJamxTekRmX3R2RkE0ZGVERnRXT3ItbU83WHBNVVlnOXFWaWpVcEFjUW90T1lkZ01QTENfc25SOFdUY0NZVkRKa3g4VnRCMG9PNXd2eldj0gHbAUFVX3lxTE5VQnNCall1Qk1WdW5MT3I1clJzUFpiUi1fUFBYa0JzUEt0ZkhUWDZkRTBPTTY1Nk1BTktRcUJXblVyWTZLRk9CQVZSbi1NdkZxWFRPVE0zZ1NjWnoxbTh0ckYxdE90cXlxWEpiZU5XZXVETFpvTi13a3RlLXRoM3dhanNxWlI0UFl3MEg4eWVVaGFGUVlYSkhlRlFhWmF6eDVhWGRuRFhWQmF1eTJHNHhqMnR1UlYtNG9NaVZibU5xVGpZcTFmUDRqcHdOYkVCc1lWMjB3V1JuSTdhOA?oc=5",
+   "snippet": "Police Arrest Victorville Man Wearing Clown Mask Accused of Sexually Assaulting Women \u00a0\u00a0 NBC Los Angeles",
+   "source": "NBC Los Angeles",
+   "date": "2022-10-26T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 6,
+   "place": "Los Angeles, CA",
+   "lat": 34.05,
+   "lon": -118.24,
+   "precision": "city",
    "verdict": "possible sighting"
   },
   {
@@ -1151,20 +1165,6 @@
    "verdict": "possible sighting"
   },
   {
-   "title": "2 clown sightings reported in Memphis",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaXFvOXJYNlkzWHZLamY5QmRnTkY0bVR3bU55VFVnNGE0Wm9CbWFteFYxS1BmTGZsMjBQSzNEV0Z3ZUJhRUEyMkxUdXpWOWE1dDBZR2VrN29xT1RwQjd1UWQzOHJmTWY0Q3VmZGw3eldOZVZQdzdDUW5pNGs2bmVwMHdGU1NndVdwRlhxTkRJZkFFdWlPRTV5a3hjNTTSAa8BQVVfeXFMT3dxMk5xc0k3eTVMR0JOOEQyeEJncEZ0a1ZobjhPVnlueThBcmhtNUdnMXdPR0V5YnBydmdZVHBQaGFVUGJ5V00xdlRsNnpQVkNQMWR6WDJfMk5WeGNCbnJSdnNZYlFSX0JKOVFFQUhERmhrWVNiRWczRDZYSjJCbjlKQ2JtMlAtNjhVX3RuMlRkSjU2QWJDX0RuZjRPNXM5Z1pzMl9icWdLYjhpWUp1QQ?oc=5",
-   "snippet": "2 clown sightings reported in Memphis \u00a0\u00a0 Action News 5",
-   "source": "Action News 5",
-   "date": "2016-09-30T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 8,
-   "place": "Memphis, TN",
-   "lat": 35.15,
-   "lon": -90.05,
-   "precision": "city",
-   "verdict": "possible sighting"
-  },
-  {
    "title": "Police: \"Creepy clown\" sightings are no laughing matter",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX1dpNWRWcmx3ZzBCRmJuUGlZc3Zfbk10N0tVVDdYQXJxbG8xbVFYR0NUWVdhSjdqd3VvTFBCUk9vTEtuN05BbHZZa2dMR0dQQ3g3QnQ3QnlVNU1NWkEzZmhhVjZSUE94QWo4UWY1dzJ6YzZLSkF5aV9vQUEzeDU0dm1sQ3RDUm9xanc?oc=5",
    "snippet": "Police: \"Creepy clown\" sightings are no laughing matter \u00a0\u00a0 13wham.com",
@@ -1233,6 +1233,20 @@
    "lon": null,
    "precision": null,
    "verdict": "possible sighting"
+  },
+  {
+   "title": "Ohio sheriff issues warning to creepy clowns",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42ZXhHOFM5QjNfLWtXMjhIWmZXSXZtWUozRVJpamVZU3J0X0I5cW9qanNaVlpYc1h1aTd3MEdyYzYtXzFodEI1bWlnX0pELVRGVE4yWEFIeGhDdEV5TzQ3WVd0YWpwSV9VUVU5dkR3N05DcG5BMFZaNGRsNnDSAYIBQVVfeXFMTkNhdGppNGU5bmxNdTJjeUJWS2w0VXZnUkZxQTdLT2tOcElleGN3U2JfUC0tT1NZLW1GdEhpd2laSW56c09zQTd6Q1JIdWlsV0VTbWVqczRIbGJpQWJQaGUwNUJJc0ZjdWI0QWhWX2dzckxpcXVSVzlEQ1hDZnZlWW8xUQ?oc=5",
+   "snippet": "Ohio sheriff issues warning to creepy clowns \u00a0\u00a0 NBC4 WCMH-TV",
+   "source": "NBC4 WCMH-TV",
+   "date": "2016-09-29T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 4,
+   "place": "Ohio",
+   "lat": 40.29,
+   "lon": -82.8,
+   "precision": "state",
+   "verdict": "mention"
   },
   {
    "title": "Ohio sheriff warns clowns: Citizens are armed",
@@ -1694,20 +1708,6 @@
    "lat": 33.82,
    "lon": -80.94,
    "precision": "state",
-   "verdict": "possible sighting"
-  },
-  {
-   "title": "Police chief says clowns 'terrorizing public' will be arrested",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdUJrbXREVEt0eGZOUGtUMHRDMVRUNGxzbWs2M0hoT1JDVjg2MUhrdU9hWml0WnlPYXlxOW8wSXpydEUyYW1ySTA3Qy0yLVBlNTNWRVFDMkZObzJ4aDdfQjdSQW1FVnJYNkFUT1V1bk5XQzRxQ2c4cmNmdHR1Vl9NYkxZNWcweDQ1allPWEdGTGd3SDQ1a2VCTk1pY3FsWmlmZzJkV29XMWlqSEhLMEpwYi16cmZrU3V3?oc=5",
-   "snippet": "Police chief says clowns 'terrorizing public' will be arrested \u00a0\u00a0 Greenville Online",
-   "source": "Greenville Online",
-   "date": "2016-09-01T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 6,
-   "place": "Greenville, SC",
-   "lat": 34.85,
-   "lon": -82.39,
-   "precision": "city",
    "verdict": "possible sighting"
   },
   {
