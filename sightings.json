@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T13:35:29.779206+00:00",
- "count": 131,
+ "updated": "2026-12-30T23:14:17.774304+00:00",
+ "count": 128,
  "items": [
   {
    "title": "Man dressed as clown spotted prowling near primary school prompting police response",
@@ -238,20 +238,6 @@
    "lat": 28.63,
    "lon": -82.45,
    "precision": "state",
-   "verdict": "mention"
-  },
-  {
-   "title": "Palm Bay, Florida police arrest man dressed as clown",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPM2pBZmJKYjEwMVJfWVJ2MjJNOFNfUHR2dTExak9heWNBMGYtdFE3WkdLVi1HdFBySlRaUXkyeEdYczZoMXVuNU1qdVpWVkJFWGhpedIBWkFVX3lxTE02WldDWGg2RmNNSUlKWVhSTEdVSWFXR2tLc3RCOHEtaUhoS0Y3SFNNUmNzT29VWkpjY3phMDNNcHMyLU1meGh5aHluQXZTanFoR1RDZndnemZYZw?oc=5",
-   "snippet": "Palm Bay, Florida police arrest man dressed as clown \u00a0\u00a0 FOX 35 Orlando",
-   "source": "FOX 35 Orlando",
-   "date": "2025-03-27T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 4,
-   "place": "Orlando, FL",
-   "lat": 28.54,
-   "lon": -81.38,
-   "precision": "city",
    "verdict": "mention"
   },
   {
@@ -596,20 +582,6 @@
    "snippet": "Vermont police arrest clown accused of sleeping in stranger\u2019s bedroom with cocaine \u00a0\u00a0 Fox 59",
    "source": "Fox 59",
    "date": "2017-10-30T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 4,
-   "place": "Vermont",
-   "lat": 44.07,
-   "lon": -72.66,
-   "precision": "state",
-   "verdict": "mention"
-  },
-  {
-   "title": "Vermont man dressed as clown arrested for unlawful trespass, possession of cocaine",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOamREdHJKSGZ3bGdtaFJ4M2JrUG5GUl9CSW04VzY1TDFfbUtFd1VZTkptbzYtd0NzM1lzbWJnckJvSVRGdGp2R0YyNk93Ui1SRFJtYXZrbU1lTl9maEZwNmFVOEpvd0lPVFB0V1g4MzZJbXdsWWotQUh0alpUb083UUF4MXJUallSaVBoM0NPY3RyOWpqTGw0VnRJNzk4dHdWWUo3UGI4MHFhMHFOMHY0QnNLWHVNYzFOT29ZTkx30gHDAUFVX3lxTE82THI0VHRnOXhsN1phTm9tRHNEMk1YR0pBem50N0l4MDNzQXkwUlR5WmhrejBwVFFyemhmS19ua3dCTFdBNm1HNDhxU0NpenFreWJNWW01ZnQzaFk3bl95YUlhQzZvMjMwc0RYZkRnLUlLaUcydDFnZHMxYjZFeWJaS19xM1JzM2hpT0hqX0tSWnBNSTlNdnRyWWhCY0tRaF81TEJ2a3M5OW5LZDNYY3loTlZ3a3pnZVIxYnRnLTgwMlM5QQ?oc=5",
-   "snippet": "Vermont man dressed as clown arrested for unlawful trespass, possession of cocaine \u00a0\u00a0 MyChamplainValley.com",
-   "source": "MyChamplainValley.com",
-   "date": "2017-10-29T07:00:00+00:00",
    "origin": "googlenews",
    "score": 4,
    "place": "Vermont",
@@ -1723,20 +1695,6 @@
    "lon": -80.94,
    "precision": "state",
    "verdict": "possible sighting"
-  },
-  {
-   "title": "Reported sightings of creepy clown sightings in South Carolina prompts warning by police",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1hVbmJUVFJ0WlpXMVdkTy1ZTUNfSVh3WVBhQ1paWFhQX01RZWs4WjZmVGxKbWh2czlFU2k4VDdmSlZqWmtOUHJOOGdTTXV6ZHJCRXhVQkc5NHNUbXNSNHBLZGx3ZEtFX3duQ1RXdFFiM3N0bXExS2owN3dxT1NEYUVYQ2Z3Qjl2MVJqeWw4ZGFlY1g2cHF0akVfRVNlN3FDY3BzV2hTSU0?oc=5",
-   "snippet": "Reported sightings of creepy clown sightings in South Carolina prompts warning by police \u00a0\u00a0 SMH.com.au",
-   "source": "SMH.com.au",
-   "date": "2016-08-31T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 12,
-   "place": "South Carolina",
-   "lat": 33.82,
-   "lon": -80.94,
-   "precision": "state",
-   "verdict": "likely sighting"
   },
   {
    "title": "Creepy Clown Sightings in South Carolina Cause a Frenzy (Published 2016)",
