@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:49:58.095398+00:00",
+ "updated": "2026-12-31T23:05:44.908886+00:00",
  "count": 133,
  "items": [
   {
@@ -127,6 +127,20 @@
    "lon": -122.33,
    "precision": "city",
    "verdict": "possible sighting"
+  },
+  {
+   "title": "2 clowns arrested after brandishing guns, harassing women in north Seattle",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWEhGRWdMbmZrSDlUTFJ0VFUyRXFnOFZEanJEb3BKb1N1TE1aUjE2dmQ0bG5KMnhfRUh1aGNWcExuS3RwX2lSZDBWQWp3c2l6Y3lyemEzblo1SWF5dVN1TlRZbzZQTk9SLXA3SGp1aFAxaDN4TkFmRVZRM200ZWFkclR2MjN1VndLS2ltLWVSUFZTSHZkNFJmZ1l3VUxTZGtyX0ROeWx6cW1qTVBwZXZ3VW1Id2Q4WVY3dEJyWWhkQzdnRUFpLUMtR013?oc=5",
+   "snippet": "2 clowns arrested after brandishing guns, harassing women in north Seattle \u00a0\u00a0 KOMO",
+   "source": "KOMO",
+   "date": "2025-09-15T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 4,
+   "place": "Seattle, WA",
+   "lat": 47.61,
+   "lon": -122.33,
+   "precision": "city",
+   "verdict": "mention"
   },
   {
    "title": "Upstate clown sightings reported in 2016",
@@ -689,6 +703,20 @@
    "verdict": "possible sighting"
   },
   {
+   "title": "UPDATE:Reported clown sighting in West Fargo",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbVpyY01la25QQndjY1FQLWRtLXhUcm5CV0NmVERiaElQNHNaMnNRWHJ0UVR2empnU2hMRFQ5Nk13SGpRX1AyQTU1RVJlaHBoX1N6aVpvNjBHcC1SX0RfcHlHNVI5eG1oNjNxSGU0LU9SZkwyOTFGWXlOREdxNE02YlZkV2NjR1FoZ2dhWWZMYmJqd0VSSGNXNXJSY1Y?oc=5",
+   "snippet": "UPDATE:Reported clown sighting in West Fargo \u00a0\u00a0 Valley News Live",
+   "source": "Valley News Live",
+   "date": "2016-10-28T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 5,
+   "place": "Fargo, ND",
+   "lat": 46.88,
+   "lon": -96.79,
+   "precision": "city",
+   "verdict": "mention"
+  },
+  {
    "title": "Clown sightings concerning students, parents, and police",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeDdVMHdwLXBkR2pKbllQbTZPTjhqSW1jU1BUUnZmVGY0a2JrV19mWEtWRk1HMmFHSEhKcUJQQndrYlNSR290aVpWRkpQaVY1NTlJSVZDVVVsQzZ1UGd5dVk2U0l6eTB2dE1Rcl9qY0gzclFEZzFWSUwxNkZSMVFLTU5kVdIBiAFBVV95cUxNSU5SSEFrTnlaNS15ckFlNnkyTnNpb1BBY19JRjBtajJRTHFNRWN0TlNQWVh5dVE1c3pjUHJzcDltNllqdnBsQ1oyWW82QmlGOUdfWV9Ocl9YY3huWVRybk4zZU43QzI2aDV6NjhFeGxKc1JMSVRmQllEaWVyMElSOVc2MHk1amRV?oc=5",
    "snippet": "Clown sightings concerning students, parents, and police \u00a0\u00a0 WREG.com",
@@ -759,6 +787,20 @@
    "verdict": "possible sighting"
   },
   {
+   "title": "'Killer clown' sighted in Thornbury as police issue warning",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcjJxd3laMlc4Q2R6YkxxSFZHM2lxWGpGdE5pTHJBeDlCOUl3WkppQ29iU003MEZkMG1NbHg0b2RfNGFURldsSDFhSmc3a1ZkX1VjbnBQYk0ydXhsVzNjSDBscmlFTjhCXzJCUUNhUzJqNGhzdWFCeVVuYWNTZU51V2FUNXdLaVJfazNTV2VibFdBdXhTY3VDZzZsa3E4QThpYlBRRGJZMA?oc=5",
+   "snippet": "'Killer clown' sighted in Thornbury as police issue warning \u00a0\u00a0 gazetteseries.co.uk",
+   "source": "gazetteseries.co.uk",
+   "date": "2016-10-11T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 7,
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "precision": null,
+   "verdict": "possible sighting"
+  },
+  {
    "title": "False reports surface of SJ clown sightings",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRmhDVkpTdUlVVmF2QVhLVm1INTNUbUNaamtGZGx5T194UmdWSXl0eWpMYlpiRlZBNEIxUmVTN2dlZGxVV0pXOXoyQTU1N1NtMjBUX0xGTFRueGRNVGVnMXh2M3RSY210VnJsRlZwQ2FYUXZWYmQ2Nk9TQzkwNGZ2SlpoOFFreUFKN2tmR0MxTjRDdEhzNGZISENIelpjZDY2ME9tLVJoZGZmdw?oc=5",
    "snippet": "False reports surface of SJ clown sightings \u00a0\u00a0 Courier-Post",
@@ -813,20 +855,6 @@
    "lon": -87.63,
    "precision": "city",
    "verdict": "possible sighting"
-  },
-  {
-   "title": "Reported clown sightings in Carter County have residents on edge",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaExfbDNNWkU5VVJEUnphbDVuT1VwelB6S2tubjl2dUZTc09Rc2M4elA4WWx5WWdLLW45eTVZcWJYMGJFU0xBb1ROWGliZGE5bmNjTFhSZFo3WjdSZk5wZVItdElaVUxLcXNmWUNlQUFBRmFIMlBycXhPT1R2ZXloTlQwcmtUc0hDWkhER1RpcGNGVHFveHfSAZsBQVVfeXFMUHQ4UVVKVllkUmhZT0k0aGkwbUxLUHIzQ1hCdEdjVnluX3ZMQW9LbElPQUd3SlBEMmV1VGFNRmNxcHlXa3p1Z3JVN2xpVnFueTdLOGRBSEJYRjFGUDBYeXFKbTRlaVQ1VzR6cjdRN0tLa0dfYS13SDg5ZHk4TGtXaVVJZk5oQngwZHYzTGdLTzFUeWNxWEZxR09OSzg?oc=5",
-   "snippet": "Reported clown sightings in Carter County have residents on edge \u00a0\u00a0 WJHL",
-   "source": "WJHL",
-   "date": "2016-10-07T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 9,
-   "place": null,
-   "lat": null,
-   "lon": null,
-   "precision": null,
-   "verdict": "likely sighting"
   },
   {
    "title": "Police: Men in clown masks, brandishing meat cleavers, charged",
@@ -1025,20 +1053,6 @@
    "verdict": "mention"
   },
   {
-   "title": "Police say Fargo area clown sighting is not suspicious",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb1h1dkRUYUVkOFZ3aU5RdjQtTk5VaHdXWURWWDh3eXhPczZpdE56RjFnTUxqd3dRVDZnNThUR1IxR3FpeUU0Qy1RT1RPdDd5YXBjSkxoNE54aDcyNEFvNGRzdkcxVXdFU2tMUEtEWlRuQXdvY2dsRWpkZmZWSTVSYXpQMGw4UXkxTUZSRXNTamRrYWh5UW5PTVNHcXd2eWJYcHVFTEoydndZZE4yZWRuS1BfUUTSAcgBQVVfeXFMUFpWYXN5WFJyaGh0WlBWMk11dlY2c0hKUXBGVmUzRVZVdW1xRWQ3VHRDU0REdFBzX2RQRTdlX1VlTm9VNWMteGZWcFlEYnNqeWdSQXdmWnNoZ093QkwxcHZaMGdlVXJaVmdVYk1RRVlwbjBYWVVqWlE5TGhjUGwwYU1QNWNEOGJscEtCYTNVTlJoeEhUWlZtdndiSGw1ODZ2UkdXNklkNHVBaEFtZkcxX2tHeVc4d0Z3NnFlV0FXNjdwU2hVSk0xTUk?oc=5",
-   "snippet": "Police say Fargo area clown sighting is not suspicious \u00a0\u00a0 Valley News Live",
-   "source": "Valley News Live",
-   "date": "2016-10-04T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 5,
-   "place": "Fargo, ND",
-   "lat": 46.88,
-   "lon": -96.79,
-   "precision": "city",
-   "verdict": "mention"
-  },
-  {
    "title": "Sheboygan police on alert for creepy clown sightings",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUkh6eGFLMU5Dd0pZUlVFNk1rV1dIS3hQU25MSDRyeGM4UWk2UTdWWkRzN3lGN284b3owSW1pS0FMSkR4Z1h3M28wY0dUTEU5MWVtOTdnd2lxTV91V3BGNUozdXdiS3E1RTBZODU5cmhYb0gyNVlJOUtOZnlhYzBPMVBScGZrVmVPZ1BwYUtvNlpBWmM?oc=5",
    "snippet": "Sheboygan police on alert for creepy clown sightings \u00a0\u00a0 WISN",
@@ -1137,20 +1151,6 @@
    "verdict": "possible sighting"
   },
   {
-   "title": "Creepy clown sightings have made their way to Topeka",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVBxR3BvVU9IMTlhTHBkd2JDdEFzWHhDbjFTaEVwdWV3T3V3QjZOVzdxTDJ0UDEzdm4wNFdvSWRlTXN2S3c5Sy1Fd29LdXhkMXc0YXFUSm1YTFpGVkRCd2RUZmR4OXlFSi1iR3M1ZzhqZWdsNHc2WWRvaDNyZk84WjFPT3E0ZDRLOGxseDlnZlBtRUhDUDg4?oc=5",
-   "snippet": "Creepy clown sightings have made their way to Topeka \u00a0\u00a0 WIBW",
-   "source": "WIBW",
-   "date": "2016-10-03T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 6,
-   "place": "Topeka, KS",
-   "lat": 39.05,
-   "lon": -95.68,
-   "precision": "city",
-   "verdict": "possible sighting"
-  },
-  {
    "title": "Reports Of Creepy Clown Sightings Across North Texas",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWUdXdnBLV3h4VFlTTTRlS3dGOFMxQXl4LUwzLW43bWVQamllbEItOVNmWnBpbE1SMzc4R3NMZ1FiZERydVRfUVUxYzRvZHlUVHVxUk5TVnFXY2FxX29vQTdUWDhnTjBLVnl1c3BrSFlXSDFlNWNGZGU3OVUwV0p5NllFVUdjZjVXTG40c29FcUhRUQ?oc=5",
    "snippet": "Reports Of Creepy Clown Sightings Across North Texas \u00a0\u00a0 CBS News",
@@ -1205,6 +1205,20 @@
    "lon": -90.05,
    "precision": "city",
    "verdict": "likely sighting"
+  },
+  {
+   "title": "Authorities Investigating More Creepy Clown Sightings in Florida",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWowQS1WY1F3QllFQ1A0QWI3NHJnX1FmSktOSEQ2RTBTTVdvVDZUWktOZENVS2VuLVR6RGc1d2lwU2VWamZLUkRoQWRnemx0eEN5d0ZTdi1sX25GdjcxX2ZxME41NnZYakRnVHg4aGpCU2plM3NoQ01MVnYwaXktQ3EzbG1MSEltc180OUQwVkd3UEM2VkVDTTFNRUJnUWxtUDVLcV8xbWEzeTRs0gG0AUFVX3lxTE1BQ2YxY1VubEFFRnVvdUlsMHBmX19ZMzJXSzBVVFpuMUNqekFiTEhiaVk0WWJTUGNFN3NGVUpUZU5RalJPalZMNUZxMUVPMVhFSFluNE52UWpoYkpSQWwtWkhCSk1FYnAyYk1QM0czN0F1cFJIVlNoaVlNN3JPOWhEd0hVbzVDcGk3YWQzQ2U5Z1hydkhRZXhwWkFIbWxRUm9xSTN2UlVRX3JkQ0pGRTJPdWJfSw?oc=5",
+   "snippet": "Authorities Investigating More Creepy Clown Sightings in Florida \u00a0\u00a0 NBC 6 South Florida",
+   "source": "NBC 6 South Florida",
+   "date": "2016-09-30T07:00:00+00:00",
+   "origin": "googlenews",
+   "score": 6,
+   "place": "Florida",
+   "lat": 28.63,
+   "lon": -82.45,
+   "precision": "state",
+   "verdict": "possible sighting"
   },
   {
    "title": "Pasco Sheriff, Schools Issue Warning About Clown Sightings",
@@ -1443,20 +1457,6 @@
    "lon": -81.97,
    "precision": "city",
    "verdict": "mention"
-  },
-  {
-   "title": "Police concerned about safety with reported clown sightings",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3pzQXdaaG5qT3ZMcE1CUjU1QU5sQVowOFVtdV9CcFYxVXFQVzh2LTdYT1J5QzFNNlVjemVIdU4xYnc5cmhVODlXQlZLcWFJeHdlN09lQjdWaVFqdXRVR2tHLWZjS3ZLT3pIelkxSk9XLUZUTnFGeVF1RGZVbndqNnpaYXVaWEhXRDJRU3NmNF9YQVI1LXVhMzhaUDk0NTVMYkJrRUlDTnlUSWZ5b1hN0gHDAUFVX3lxTE1oZUxBRW43aGZiOUNpWkRUbWQ1VUdFYlk0RVBCT21UQlY2WWlQRmJQQkRwY0lCN0hNZ0VyV3l2VVJvZC1LVUQzLUpKUDVObm1tMDZDMk1MTUZKU2otLXQwMFk5bkpCSjczVW1lWlR5ZVNrVTR3X2Jmb1pQbHRyVnBCbDNOYlItQWNJb3FTdDM0NzlBN2cwZ0JHREc0S09SQVJnazVtWjNkaUd5YnBRVHlDYXdzcjRLalVsV3ROcmpyVWNzSQ?oc=5",
-   "snippet": "Police concerned about safety with reported clown sightings \u00a0\u00a0 WHSV",
-   "source": "WHSV",
-   "date": "2016-09-23T07:00:00+00:00",
-   "origin": "googlenews",
-   "score": 10,
-   "place": null,
-   "lat": null,
-   "lon": null,
-   "precision": null,
-   "verdict": "likely sighting"
   },
   {
    "title": "Residents aren't amused about creepy clown sightings",
